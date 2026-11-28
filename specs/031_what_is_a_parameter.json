@@ -1,0 +1,248 @@
+{
+ "id": "031_what_is_a_parameter",
+ "series": "How It Actually Works",
+ "voice": "am_liam",
+ "speed": 1.05,
+ "engine": 5,
+ "phrases": [
+  {
+   "say": "When an A I model has four hundred and five billion parameters, what are we actually counting?",
+   "cap": "When an AI model has 405 billion parameters, what are we actually counting?",
+   "pause": 0.3
+  },
+  {
+   "say": "Here's what one is. And the twist comes last.",
+   "pause": 0.25
+  },
+  {
+   "say": "A parameter is just a number inside the model. Think of it as a dial.",
+   "pause": 0.25
+  },
+  {
+   "say": "Before training starts, every dial is set to a random value.",
+   "pause": 0.25
+  },
+  {
+   "say": "The model guesses the next word. When it's wrong, an algorithm nudges every dial, so the error is smaller next time.",
+   "pause": 0.3
+  },
+  {
+   "say": "Just storing four hundred and five billion of them takes about eight hundred and ten gigabytes, at sixteen bit precision.",
+   "cap": "Just storing 405 billion of them takes about 810 GB, at 16-bit precision.",
+   "pause": 0.3
+  },
+  {
+   "say": "Now the twist. The eight billion parameter Llama three from Meta is a better model than the seventy billion Llama two.",
+   "cap": "Now the twist. The 8 billion parameter Llama 3 from Meta is a better model than the 70 billion Llama 2.",
+   "pause": 0.5
+  },
+  {
+   "say": "The small one learned from about fifteen trillion words. The big one, about two trillion.",
+   "cap": "The small one learned from about 15 trillion words. The big one, about 2 trillion.",
+   "pause": 0.3
+  },
+  {
+   "say": "My take: parameters are room to learn. What fills that room is the data.",
+   "pause": 0.25
+  },
+  {
+   "say": "Follow for more. Sources are in the description."
+  }
+ ],
+ "beats": [
+  {
+   "k": "scene",
+   "at": -1,
+   "head": "405 billion\nof what?",
+   "hl": "405 billion",
+   "sub": "Meta's Llama 3.1, July 2024",
+   "pose": "shrug",
+   "prop": {
+    "kind": "big",
+    "text": "405B",
+    "hl": "405B"
+   }
+  },
+  {
+   "k": "scene",
+   "at": 1,
+   "head": "Wait for\nthe twist",
+   "hl": "twist",
+   "pose": "point",
+   "bit": "A twist?"
+  },
+  {
+   "k": "scene",
+   "at": 2,
+   "head": "A parameter\nis a dial",
+   "hl": "dial",
+   "sub": "A number the model learns",
+   "pose": "point",
+   "prop": {
+    "kind": "big",
+    "text": "DIAL",
+    "hl": "DIAL"
+   }
+  },
+  {
+   "k": "scene",
+   "at": 3,
+   "head": "Every dial\nstarts random",
+   "hl": "random",
+   "pose": "shrug",
+   "prop": {
+    "kind": "big",
+    "text": "???",
+    "hl": "???"
+   }
+  },
+  {
+   "k": "scene",
+   "at": 4,
+   "head": "Wrong? Nudge\nthe dials",
+   "hl": "Nudge",
+   "sub": "No human sets them by hand",
+   "pose": "facepalm",
+   "bit": "Oops."
+  },
+  {
+   "k": "scene",
+   "at": 5,
+   "head": "810 GB just\nto hold them",
+   "hl": "810 GB",
+   "sub": "Hugging Face, Llama 3.1 405B",
+   "pose": "point",
+   "prop": {
+    "kind": "big",
+    "text": "810 GB",
+    "hl": "810 GB"
+   }
+  },
+  {
+   "k": "scene",
+   "at": 6,
+   "head": "8 billion beats\n70 billion",
+   "hl": "8 billion",
+   "sub": "MIT Technology Review",
+   "pose": "point",
+   "prop": {
+    "kind": "big",
+    "text": "8B",
+    "hl": "8B"
+   }
+  },
+  {
+   "k": "scene",
+   "at": 7,
+   "head": "15 trillion\nvs 2 trillion",
+   "hl": "15 trillion",
+   "pose": "point",
+   "bit": "More reading!"
+  },
+  {
+   "k": "scene",
+   "at": 8,
+   "head": "Size is room.\nData fills it.",
+   "hl": "Data",
+   "pose": "idle",
+   "bit": "Got it!"
+  },
+  {
+   "k": "scene",
+   "at": 9,
+   "head": "@theunhyped.ai",
+   "hl": "",
+   "sub": "Tech, without the hype.",
+   "pose": "wave",
+   "bit": "Bye!"
+  }
+ ],
+ "cover": {
+  "head": "405 billion\nof what?",
+  "hl": "405 billion",
+  "pose": "shrug",
+  "bit": "Dials!"
+ },
+ "sources": [
+  {
+   "claim": "Parameters are often said to be the dials and levers that control how a model behaves; each parameter is set to a random value when training starts; the training algorithm tweaks each parameter so the error is smaller next time; Llama 3 8B, trained on about 15 trillion words, is a better model than the 70B Llama 2, trained on about 2 trillion; 'not so much how many you have, but what you do with them'",
+   "url": "https://www.technologyreview.com/2026/01/07/1130795/what-even-is-a-parameter/",
+   "fetched": "2026-11-29"
+  },
+  {
+   "claim": "Llama 3.1 405B, a dense model of 405 billion parameters, published July 23, 2024; memory to load: FP16 810 GB, FP8 405 GB, INT4 203 GB",
+   "url": "https://huggingface.co/blog/llama31",
+   "fetched": "2026-11-29"
+  },
+  {
+   "claim": "At 405 billion parameters, Meta's model would require roughly 810GB of memory to run at the full 16-bit precision it was trained at (Jul 23, 2024)",
+   "url": "https://www.theregister.com/2024/07/23/meta_llama31_405b/",
+   "fetched": "2026-11-29"
+  },
+  {
+   "claim": "IBM: model parameters are the learned values within a model; weights and biases are adjusted with backpropagation during training to minimize errors; hyperparameters are set in advance",
+   "url": "https://www.ibm.com/think/topics/model-parameters",
+   "fetched": "2026-11-29"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "breaking": false,
+  "post_at": "2026-11-30T23:30:00+05:30",
+  "instagram_caption": "Meta's Llama 3.1 has 405 billion parameters. So what is a parameter?\n\nIt's a number inside the model, often described as a dial. Every dial starts at a random value, and during training an algorithm nudges them so the model's guesses get less wrong each time (MIT Technology Review, IBM). Just storing 405 billion of them takes about 810 GB at 16-bit precision (Hugging Face).\n\nThe twist: MIT Technology Review notes Meta's 8 billion parameter Llama 3 is a better model than its 70 billion Llama 2, because it learned from about 15 trillion words instead of about 2 trillion.\n\nThe lesson: parameter count is room to learn, not a score.\n\nSource: MIT Technology Review, Jan 7, 2026; Hugging Face, Jul 23, 2024.\n\nDo you pay attention to model sizes when you pick an AI tool?\n\n#theunhyped #AI #MachineLearning #LLM #HowItWorks",
+  "youtube_title": "What Is a Parameter in AI? (405 Billion of What?)",
+  "youtube_description": "A parameter is a number inside an AI model, often described as a dial. Every dial starts random, and training nudges them so the model's guesses get less wrong. Meta's Llama 3.1 has 405 billion of them, about 810 GB at 16-bit precision. But size isn't everything: Meta's 8 billion parameter Llama 3 beats its 70 billion Llama 2, because it learned from far more text.\n\nSources:\n• MIT Technology Review, \"LLMs contain a LOT of parameters. But what's a parameter?\" (Jan 7, 2026)\n• Hugging Face, \"Llama 3.1 - 405B, 70B & 8B with multilinguality and long context\" (Jul 23, 2024)\n• The Register, Meta's Llama 3.1 405B coverage (Jul 23, 2024)\n• IBM, \"What are model parameters?\" (2025)\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#AI #MachineLearning #Shorts",
+  "youtube_tags": [
+   "AI parameters",
+   "what is a parameter",
+   "LLM",
+   "Llama 3.1",
+   "405B",
+   "machine learning",
+   "how AI works",
+   "the unhyped"
+  ]
+ },
+ "math": [
+  {
+   "expr": "405",
+   "expect": "405",
+   "note": "Llama 3.1 405B has 405 billion parameters (Hugging Face, The Register)"
+  },
+  {
+   "expr": "2024",
+   "expect": "2024",
+   "note": "Llama 3.1 released July 23, 2024 (Hugging Face, The Register)"
+  },
+  {
+   "expr": "405e9*2/1e9",
+   "expect": "810.0",
+   "note": "405 billion parameters x 2 bytes (16-bit) = 810 GB; Hugging Face table lists FP16 810 GB"
+  },
+  {
+   "expr": "16",
+   "expect": "16",
+   "note": "16-bit precision (FP16/BF16), The Register: 'full 16-bit precision it was trained at'"
+  },
+  {
+   "expr": "8",
+   "expect": "8",
+   "note": "Llama 3 8B (MIT Technology Review)"
+  },
+  {
+   "expr": "70",
+   "expect": "70",
+   "note": "Llama 2 70B (MIT Technology Review)"
+  },
+  {
+   "expr": "15",
+   "expect": "15",
+   "note": "Llama 3 8B trained on about 15 trillion words (MIT Technology Review)"
+  },
+  {
+   "expr": "2",
+   "expect": "2",
+   "note": "Llama 2 70B trained on about 2 trillion words (MIT Technology Review)"
+  }
+ ]
+}

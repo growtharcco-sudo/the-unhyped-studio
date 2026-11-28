@@ -14,7 +14,6 @@ the October 2026 $2 trillion Nasdaq wipeout.
 | How It Actually Works | What an AI agent actually is (and isn't) | vendor docs, a real agent product |
 | Road to Superintelligence | When AI improves itself: what's real today | lab publications, Flint follow-ups |
 | How It Actually Works | How end-to-end encryption works, in one picture | Signal protocol docs, WhatsApp white paper |
-| How It Actually Works | What a "parameter" is in a 1-trillion-parameter model | model cards, papers |
 | Road to Superintelligence | What the big AI labs say their goal is, in their own words | OpenAI Charter, DeepMind, Anthropic sites |
 | How It Actually Works | How Starlink gets internet from space | SpaceX / FCC filings |
 | How It Actually Works | How a deepfake is made, and 3 ways they still slip up | research papers, reputable explainers |
@@ -46,3 +45,4 @@ the October 2026 $2 trillion Nasdaq wipeout.
 - 2026-11-27 027_tsmc_explained: Why so many top chips come from one company in Taiwan (How It Actually Works)
 - 2026-11-29 028_coffee_pot_webcam: One of the first webcams watched a coffee pot (Quick Fact)
 - 2026-11-29 030_deleted_files_myth: "Deleting a file erases it" (Myth vs Reality)
+- 2026-11-29 031_what_is_a_parameter: What a "parameter" actually is (How It Actually Works)

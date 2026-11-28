@@ -1,0 +1,18 @@
+{
+ "slot": "evening",
+ "breaking": false,
+ "post_at": "2026-11-30T23:30:00+05:30",
+ "instagram_caption": "Meta's Llama 3.1 has 405 billion parameters. So what is a parameter?\n\nIt's a number inside the model, often described as a dial. Every dial starts at a random value, and during training an algorithm nudges them so the model's guesses get less wrong each time (MIT Technology Review, IBM). Just storing 405 billion of them takes about 810 GB at 16-bit precision (Hugging Face).\n\nThe twist: MIT Technology Review notes Meta's 8 billion parameter Llama 3 is a better model than its 70 billion Llama 2, because it learned from about 15 trillion words instead of about 2 trillion.\n\nThe lesson: parameter count is room to learn, not a score.\n\nSource: MIT Technology Review, Jan 7, 2026; Hugging Face, Jul 23, 2024.\n\nDo you pay attention to model sizes when you pick an AI tool?\n\n#theunhyped #AI #MachineLearning #LLM #HowItWorks",
+ "youtube_title": "What Is a Parameter in AI? (405 Billion of What?)",
+ "youtube_description": "A parameter is a number inside an AI model, often described as a dial. Every dial starts random, and training nudges them so the model's guesses get less wrong. Meta's Llama 3.1 has 405 billion of them, about 810 GB at 16-bit precision. But size isn't everything: Meta's 8 billion parameter Llama 3 beats its 70 billion Llama 2, because it learned from far more text.\n\nSources:\n• MIT Technology Review, \"LLMs contain a LOT of parameters. But what's a parameter?\" (Jan 7, 2026)\n• Hugging Face, \"Llama 3.1 - 405B, 70B & 8B with multilinguality and long context\" (Jul 23, 2024)\n• The Register, Meta's Llama 3.1 405B coverage (Jul 23, 2024)\n• IBM, \"What are model parameters?\" (2025)\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#AI #MachineLearning #Shorts",
+ "youtube_tags": [
+  "AI parameters",
+  "what is a parameter",
+  "LLM",
+  "Llama 3.1",
+  "405B",
+  "machine learning",
+  "how AI works",
+  "the unhyped"
+ ]
+}
