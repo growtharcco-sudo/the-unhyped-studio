@@ -1,0 +1,154 @@
+{
+ "id": "030_deleted_files_myth",
+ "series": "Myth vs Reality",
+ "style": "stick",
+ "beats": [
+  {
+   "say": "You deleted the file and emptied the trash. So it's gone, right?",
+   "pause": 0.3,
+   "show": {
+    "head": "Deleted means\ngone?",
+    "hl": "gone?",
+    "pose": "swipe",
+    "prop": {
+     "kind": "big",
+     "text": "DEL",
+     "hl": "DEL"
+    }
+   }
+  },
+  {
+   "say": "Not quite. Often, it's still there.",
+   "pause": 0.5,
+   "show": {
+    "head": "Not quite.",
+    "hl": "Not",
+    "size": 130,
+    "pose": "facepalm",
+    "bit": "Still there?"
+   }
+  },
+  {
+   "say": "When you delete a file, the computer mostly just marks its space as free.",
+   "pause": 0.25,
+   "show": {
+    "head": "Space marked\nas free",
+    "hl": "free",
+    "sub": "Wisconsin consumer protection agency",
+    "pose": "point",
+    "prop": {
+     "kind": "big",
+     "text": "FREE",
+     "hl": "FREE"
+    }
+   }
+  },
+  {
+   "say": "The data stays there until something new is written over it.",
+   "pause": 0.25,
+   "show": {
+    "head": "It stays until\noverwritten",
+    "hl": "overwritten",
+    "pose": "shrug",
+    "prop": {
+     "kind": "big",
+     "text": "0101",
+     "hl": "0101"
+    }
+   }
+  },
+  {
+   "say": "The U S government's cyber agency warns a deleted file is often still recoverable.",
+   "cap": "The US government's cyber agency warns a deleted file is often still recoverable.",
+   "pause": 0.4,
+   "show": {
+    "head": "Often still\nrecoverable",
+    "hl": "recoverable",
+    "sub": "CISA, the US cyber agency",
+    "pose": "point",
+    "prop": {
+     "kind": "big",
+     "text": "CISA",
+     "hl": "CISA"
+    }
+   }
+  },
+  {
+   "say": "Selling a device? The agency says encrypt it first, then wipe it the maker's way.",
+   "pause": 0.25,
+   "show": {
+    "head": "Encrypt, then\nwipe it",
+    "hl": "Encrypt",
+    "sub": "Follow Apple, Google or Microsoft's steps",
+    "pose": "point",
+    "bit": "Noted!"
+   }
+  },
+  {
+   "say": "My take: delete hides a file. It doesn't destroy it.",
+   "pause": 0.25,
+   "show": {
+    "head": "Hidden, not\ndestroyed",
+    "hl": "not",
+    "pose": "idle",
+    "bit": "Myth!"
+   }
+  },
+  {
+   "say": "Follow for more. Sources are in the description.",
+   "show": {
+    "head": "@theunhyped.ai",
+    "hl": "",
+    "sub": "Tech, without the hype.",
+    "pose": "wave",
+    "bit": "Bye!"
+   }
+  }
+ ],
+ "cover": {
+  "head": "Deleted means\ngone?",
+  "hl": "gone?",
+  "pose": "swipe",
+  "bit": "Myth!"
+ },
+ "math": [],
+ "sources": [
+  {
+   "claim": "CISA: 'When you delete a file from your device, it is often still recoverable'; data in the trash or recycle bin is not permanently deleted, the OS simply allows it to eventually be overwritten; files may remain if all you did was hit delete and empty the trash; encrypt your device first if you plan to sell it; follow manufacturer guidance for Windows, macOS, iOS and Android",
+   "url": "https://cisa.gov/resources-tools/training/protecting-data-old-devices-you-dont-use-anymore",
+   "fetched": "2026-11-29"
+  },
+  {
+   "claim": "Wisconsin DATCP: when you delete a file, your computer only sets a marker that the file is no longer available; deleted files stay until overwritten; basic software can retrieve the data",
+   "url": "https://datcp.wi.gov/Pages/Publications/IDTheftComputerDisposal624.aspx",
+   "fetched": "2026-11-29"
+  },
+  {
+   "claim": "Tom's Guide: simply deleting the data by emptying the trash folder won't totally wipe that information away",
+   "url": "https://www.tomsguide.com/us/how-to-erase-personal-data,news-18034.html",
+   "fetched": "2026-11-29"
+  },
+  {
+   "claim": "TRIM often makes conventional recovery from a modern SSD far less successful than from a hard drive, but timing and result depend on the drive; until overwritten, data on a hard drive is still readable",
+   "url": "https://maketecheasier.com/hard-drive-deletion-versus-ssd-trim/",
+   "fetched": "2026-11-29"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "breaking": false,
+  "post_at": "2026-11-30T08:00:00+05:30",
+  "instagram_caption": "Deleting a file and emptying the trash doesn't always erase it.\n\nWhen you delete a file, your computer mostly marks its space as free, and the data stays until something new is written over it (Wisconsin consumer protection agency). CISA, the US cyber agency, warns that a deleted file is often still recoverable.\n\nOn many newer solid-state drives, recovery is harder, but it isn't something to count on. Before you sell or give away a device, CISA says to encrypt it first and wipe it using the maker's official steps.\n\nThe lesson: delete hides a file. It doesn't destroy it.\n\nSource: CISA; Wisconsin DATCP.\n\nHave you ever sold a phone or laptop without wiping it first?\n\n#theunhyped #Privacy #CyberSecurity #TechMyths #DataSecurity",
+  "youtube_title": "Deleted Files Aren't Really Gone: Myth vs Reality",
+  "youtube_description": "Emptying the trash doesn't always erase a file. Your computer mostly marks the space as free, and the data stays until it is overwritten, so a deleted file is often still recoverable, CISA warns. Before selling a device, CISA advises encrypting it first and wiping it with the maker's official steps.\n\nSources:\n• CISA, \"Protecting Data on Old Devices You Don't Use Anymore\"\n• Wisconsin DATCP, \"Computer Disposal Guidelines\"\n• Make Tech Easier, \"Deleting a file usually doesn't erase it\" (Sep 2026)\n• Tom's Guide, \"How to Erase Your Data From an Old Computer or Phone\"\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#Privacy #CyberSecurity #Shorts",
+  "youtube_tags": [
+   "deleted files",
+   "recover deleted files",
+   "data privacy",
+   "CISA",
+   "wipe your phone",
+   "tech myths",
+   "the unhyped"
+  ]
+ }
+}
