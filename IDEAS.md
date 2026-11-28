@@ -44,3 +44,4 @@ the October 2026 $2 trillion Nasdaq wipeout.
 - 2026-11-27 024_megapixels_myth: "More megapixels means better photos" (Myth vs Reality)
 - 2026-11-27 026_first_text_message: The first text message said "Merry Christmas" (Quick Fact)
 - 2026-11-27 027_tsmc_explained: Why so many top chips come from one company in Taiwan (How It Actually Works)
+- 2026-11-29 028_coffee_pot_webcam: One of the first webcams watched a coffee pot (Quick Fact)

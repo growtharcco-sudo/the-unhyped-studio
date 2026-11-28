@@ -1,0 +1,191 @@
+{
+ "id": "028_coffee_pot_webcam",
+ "series": "Quick Fact",
+ "style": "stick",
+ "beats": [
+  {
+   "say": "One of the first web cams wasn't watching people. It watched a coffee pot.",
+   "pause": 0.3,
+   "show": {
+    "head": "The webcam that\nwatched coffee",
+    "hl": "coffee",
+    "pose": "point",
+    "prop": {
+     "kind": "big",
+     "text": "CAM",
+     "hl": "CAM"
+    }
+   },
+   "cap": "One of the first webcams wasn't watching people. It watched a coffee pot."
+  },
+  {
+   "say": "Cambridge University, nineteen ninety one.",
+   "cap": "Cambridge University, 1991.",
+   "pause": 0.25,
+   "show": {
+    "head": "Cambridge,\n1991",
+    "hl": "1991",
+    "sub": "University Computer Laboratory",
+    "pose": "shrug",
+    "prop": {
+     "kind": "big",
+     "text": "1991",
+     "hl": "1991"
+    }
+   }
+  },
+  {
+   "say": "Some researchers climbed several flights of stairs, just to check the pot.",
+   "pause": 0.25,
+   "show": {
+    "head": "Stairs, just\nfor coffee",
+    "hl": "coffee",
+    "pose": "facepalm",
+    "bit": "All that way?"
+   }
+  },
+  {
+   "say": "So they aimed a camera at it, updating about three times a minute.",
+   "pause": 0.4,
+   "show": {
+    "head": "3 pictures\na minute",
+    "hl": "3",
+    "sub": "Greyscale, on their own network",
+    "pose": "point",
+    "prop": {
+     "kind": "big",
+     "text": "3/min",
+     "hl": "3/min"
+    }
+   }
+  },
+  {
+   "say": "In nineteen ninety three, it went on the web.",
+   "cap": "In 1993, it went on the web.",
+   "pause": 0.25,
+   "show": {
+    "head": "On the web\nin 1993",
+    "hl": "1993",
+    "pose": "point",
+    "prop": {
+     "kind": "big",
+     "text": "WWW",
+     "hl": "WWW"
+    }
+   }
+  },
+  {
+   "say": "In two thousand one, the lab's longest serving pot sold on eBay for three thousand three hundred and fifty pounds.",
+   "cap": "In 2001, the lab's longest-serving pot sold on eBay for £3,350.",
+   "pause": 0.5,
+   "show": {
+    "head": "Sold for\n£3,350",
+    "hl": "£3,350",
+    "sub": "Bought by Spiegel Online",
+    "pose": "point",
+    "prop": {
+     "kind": "big",
+     "text": "eBay",
+     "hl": "eBay"
+    }
+   }
+  },
+  {
+   "say": "My take: big tech ideas often start with a small annoyance.",
+   "pause": 0.25,
+   "show": {
+    "head": "Big idea,\nsmall annoyance",
+    "hl": "small",
+    "pose": "idle",
+    "bit": "Coffee!"
+   }
+  },
+  {
+   "say": "Follow for more. Sources are in the description.",
+   "show": {
+    "head": "@theunhyped.ai",
+    "hl": "",
+    "sub": "Tech, without the hype.",
+    "pose": "wave",
+    "bit": "Bye!"
+   }
+  }
+ ],
+ "cover": {
+  "head": "The webcam that\nwatched coffee",
+  "hl": "coffee",
+  "pose": "point",
+  "bit": "1991!"
+ },
+ "math": [
+  {
+   "expr": "1991",
+   "expect": "1991",
+   "note": "camera pointed at the pot in 1991 (Cambridge Computer Lab timeline; The Register; IT World Canada)"
+  },
+  {
+   "expr": "3",
+   "expect": "3",
+   "note": "image updated about three times a minute (Quentin Stafford-Fraser, Cambridge Computer Lab; Digital Camera World)"
+  },
+  {
+   "expr": "1993",
+   "expect": "1993",
+   "note": "connected to the web in November 1993 (Cambridge Computer Lab timeline; The Register)"
+  },
+  {
+   "expr": "2001",
+   "expect": "2001",
+   "note": "pot auctioned on eBay in August 2001 as the lab moved (The Register, Aug 13, 2001)"
+  },
+  {
+   "expr": "3350",
+   "expect": "3350",
+   "note": "sold for 3,350 pounds to Spiegel Online (The Register; IT World Canada; Cambridge timeline)"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Late 1991: researchers including Paul Jardetzky and Quentin Stafford-Fraser point a camera at a coffee pot; Nov 1993: Dan Gordon and Martyn Johnson connect it to the web; Aug 2001: longest-serving pot auctioned on eBay, sold to Spiegel Online for 3,350 pounds; camera switched off 22 Aug 2001",
+   "url": "https://www.cl.cam.ac.uk/coffee/qsf/timeline.html",
+   "fetched": "2026-11-29"
+  },
+  {
+   "claim": "Stafford-Fraser: coffee club members had to go several flights of stairs; image updated about three times a minute, greyscale",
+   "url": "https://www.cl.cam.ac.uk/coffee/qsf/coffee.html",
+   "fetched": "2026-11-29"
+  },
+  {
+   "claim": "Trojan Room coffee pot sells for 3,350 pounds; Spiegel Online bought the pot; story began in 1991; in 1993 the image went over the web; department moving to new premises",
+   "url": "https://www.theregister.com/2001/08/13/trojan_room_coffee_pot_sells/",
+   "fetched": "2026-11-29"
+  },
+  {
+   "claim": "Sold for 3,350 pounds (US$4,767); editors of Spiegel Online placed the winning bid; began in 1991",
+   "url": "https://itworldcanada.com/?p=32284",
+   "fetched": "2026-11-29"
+  },
+  {
+   "claim": "Three greyscale images per minute; final image captured August 22, 2001; sold on eBay for 3,350 pounds",
+   "url": "https://www.digitalcameraworld.com/tech/webcams/the-worlds-first-webcam-was-set-up-by-caffeine-starved-computer-scientists-to-watch-a-coffee-pot",
+   "fetched": "2026-11-29"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "breaking": false,
+  "post_at": "2026-11-29T08:00:00+05:30",
+  "instagram_caption": "One of the first webcams ever was pointed at a coffee pot.\n\nIn 1991, researchers at the University of Cambridge Computer Laboratory aimed a camera at the pot in the Trojan Room, so colleagues on other floors could check it before climbing the stairs. The picture updated about three times a minute, and in 1993 it went on the web (Cambridge Computer Lab, The Register).\n\nWhen the lab moved in 2001, its longest-serving pot sold on eBay for £3,350 to the German news site Spiegel Online (The Register, IT World Canada).\n\nThe lesson: big ideas in tech often start with a small annoyance.\n\nSource: University of Cambridge Computer Laboratory; The Register, Aug 13, 2001.\n\nWhat everyday annoyance would you point a camera at?\n\n#theunhyped #Webcam #TechHistory #Internet #QuickFact",
+  "youtube_title": "One of the First Webcams Ever Watched a Coffee Pot",
+  "youtube_description": "In 1991, researchers at the University of Cambridge Computer Laboratory pointed a camera at their coffee pot so colleagues could check it without climbing the stairs. The picture updated about three times a minute, and in 1993 it went on the web. In 2001 the lab's longest-serving pot sold on eBay for £3,350 to Spiegel Online.\n\nSources:\n• University of Cambridge Computer Laboratory, \"The Trojan Room Coffee Pot: a timeline\"\n• Quentin Stafford-Fraser, \"The Trojan Room Coffee Pot, a (non-technical) biography\", University of Cambridge\n• The Register, \"Trojan Room coffee pot sells for £3,350\" (Aug 13, 2001)\n• IT World Canada, \"Web cam coffee pot served up in auction\" (Aug 2001)\n• Digital Camera World, \"The world's first webcam was set up to watch a coffee pot\"\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#Webcam #TechHistory #Shorts",
+  "youtube_tags": [
+   "first webcam",
+   "Trojan Room coffee pot",
+   "Cambridge",
+   "tech history",
+   "webcam history",
+   "internet history",
+   "the unhyped"
+  ]
+ }
+}
