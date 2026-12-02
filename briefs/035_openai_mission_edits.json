@@ -1,0 +1,198 @@
+{
+ "id": "035_openai_mission_edits",
+ "series": "Road to Superintelligence",
+ "style": "stick",
+ "beats": [
+  {
+   "say": "In twenty sixteen, Open A I said its goal wasn't tied to making money.",
+   "cap": "In 2016, OpenAI said its goal wasn't tied to making money.",
+   "pause": 0.3,
+   "show": {
+    "head": "OpenAI's goal\nin 2016",
+    "hl": "2016",
+    "pose": "point",
+    "prop": {
+     "kind": "big",
+     "text": "2016",
+     "hl": "2016"
+    }
+   }
+  },
+  {
+   "say": "Its tax filing said: unconstrained by a need to generate financial return.",
+   "pause": 0.4
+  },
+  {
+   "say": "Developer Simon Willison tracked how that wording changed, year by year.",
+   "pause": 0.25,
+   "show": {
+    "head": "Then the\nwords changed",
+    "hl": "changed",
+    "sub": "Simon Willison, from the filings",
+    "pose": "shrug",
+    "bit": "How?"
+   }
+  },
+  {
+   "say": "In twenty twenty two, it added one word: safely.",
+   "cap": "In 2022, it added one word: safely.",
+   "pause": 0.4,
+   "show": {
+    "head": "2022: one\nword added",
+    "hl": "added",
+    "pose": "point",
+    "prop": {
+     "kind": "big",
+     "text": "SAFELY",
+     "hl": "SAFELY"
+    }
+   }
+  },
+  {
+   "say": "Then in the twenty twenty four filing, almost all of it was cut.",
+   "cap": "Then in the 2024 filing, almost all of it was cut.",
+   "pause": 0.3,
+   "show": {
+    "head": "2024: almost\nall cut",
+    "hl": "cut",
+    "pose": "facepalm",
+    "bit": "Gone?"
+   }
+  },
+  {
+   "say": "What's left: ensure that artificial general intelligence benefits all of humanity.",
+   "pause": 0.25,
+   "show": {
+    "head": "What's left",
+    "hl": "left",
+    "sub": "no money line, no \"safely\"",
+    "pose": "sign",
+    "sign": "ALL OF HUMANITY"
+   }
+  },
+  {
+   "say": "The old charter also had a pledge.",
+   "pause": 0.25,
+   "show": {
+    "head": "An old\npledge",
+    "hl": "pledge",
+    "sub": "OpenAI's charter",
+    "pose": "point",
+    "prop": {
+     "kind": "big",
+     "text": "STEP ASIDE",
+     "hl": "STEP"
+    }
+   }
+  },
+  {
+   "say": "If a safety focused rival got close to A G I first, Open A I would stop competing and help it.",
+   "cap": "If a safety-focused rival got close to AGI first, OpenAI would stop competing and help it.",
+   "pause": 0.3
+  },
+  {
+   "say": "Its new principles, from April twenty twenty six, don't mention it, Euro news noted. The charter page still does.",
+   "cap": "Its new principles, from April 2026, don't mention it, Euronews noted. The charter page still does.",
+   "pause": 0.3,
+   "show": {
+    "head": "Missing from\nthe new rules",
+    "hl": "Missing",
+    "sub": "April 2026 principles, per Euronews",
+    "pose": "shrug",
+    "bit": "Hmm."
+   }
+  },
+  {
+   "say": "My take: reread a mission statement now and then. The edits tell the story.",
+   "pause": 0.25,
+   "show": {
+    "head": "The edits tell\nthe story",
+    "hl": "edits",
+    "pose": "idle",
+    "prop": {
+     "kind": "big",
+     "text": "EDITS",
+     "hl": "EDITS"
+    }
+   }
+  },
+  {
+   "say": "Follow for more. Sources are in the description.",
+   "show": {
+    "head": "@theunhyped.ai",
+    "hl": "",
+    "sub": "Tech, without the hype.",
+    "pose": "wave",
+    "bit": "Bye!"
+   }
+  }
+ ],
+ "cover": {
+  "head": "OpenAI changed\nits mission",
+  "hl": "mission",
+  "pose": "point",
+  "bit": "How?"
+ },
+ "math": [
+  {
+   "expr": "2016",
+   "expect": "2016",
+   "note": "original 2016 mission: 'unconstrained by a need to generate financial return' (Simon Willison, from OpenAI's IRS filings)"
+  },
+  {
+   "expr": "2022",
+   "expect": "2022",
+   "note": "2022 filing added 'safely' (Simon Willison)"
+  },
+  {
+   "expr": "2024",
+   "expect": "2024",
+   "note": "2024 filing cut it to 'ensure that artificial general intelligence benefits all of humanity' (Simon Willison)"
+  },
+  {
+   "expr": "2026",
+   "expect": "2026",
+   "note": "'Our principles' by Sam Altman, April 26, 2026 (OpenAI); Euronews April 27, 2026"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "OpenAI's mission in IRS filings 2016 to 2024: 2016 'advance digital intelligence ... unconstrained by a need to generate financial return'; 2022 added 'safely'; 2024 'deleted almost the entire thing': 'ensure that artificial general intelligence benefits all of humanity'",
+   "url": "https://simonwillison.net/2026/Feb/13/openai-mission-statement/",
+   "fetched": "2026-12-03"
+  },
+  {
+   "claim": "OpenAI's 2026 principles: 'In 2026, there is no mention of stepping aside to help a greater cause'; both versions keep 'benefits all of humanity'",
+   "url": "https://www.euronews.com/2026/04/27/openai-just-changed-its-principals-heres-whats-changing",
+   "fetched": "2026-12-03"
+  },
+  {
+   "claim": "Charter: 'if a value-aligned, safety-conscious project comes close to building AGI before we do, we commit to stop competing with and start assisting this project'",
+   "url": "https://openai.com/charter/",
+   "fetched": "2026-12-03"
+  },
+  {
+   "claim": "'Our principles', Sam Altman, April 26, 2026: 'Our mission is to ensure that AGI benefits all of humanity'",
+   "url": "https://openai.com/index/our-principles/",
+   "fetched": "2026-12-03"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "breaking": false,
+  "post_at": "2026-12-04T23:30:00+05:30",
+  "instagram_caption": "In 2016, OpenAI said its goal was \"unconstrained by a need to generate financial return.\"\n\nDeveloper Simon Willison tracked OpenAI's mission in its US tax filings year by year. In 2022 it added the word \"safely\". In the 2024 filing almost all of it was cut, leaving: ensure that artificial general intelligence benefits all of humanity.\n\nOpenAI's charter also pledged that if a safety-focused rival got close to AGI first, OpenAI would stop competing and help it. Euronews noted that OpenAI's new principles from April 2026 don't mention that pledge, though the charter page still carries it.\n\nWhy it matters: the companies racing toward AGI write their own rules, so the edits are worth watching.\n\nSources: Simon Willison; Euronews, Apr 27, 2026; OpenAI.\n\nShould AI labs have to explain every change to their mission?\n\n#theunhyped #OpenAI #AGI #AISafety #AI",
+  "youtube_title": "How OpenAI's Mission Statement Quietly Changed",
+  "youtube_description": "In 2016, OpenAI's mission said it was unconstrained by a need to generate financial return. Its tax filings show the wording changing year by year, gaining the word safely in 2022 and being cut down in 2024 to: ensure that artificial general intelligence benefits all of humanity. OpenAI's new principles from April 2026 also leave out the charter's pledge to stop competing and help a safety-focused rival that gets close to AGI first.\n\nSources:\n• Simon Willison, \"The evolution of OpenAI's mission statement\" (Feb 13, 2026)\n• Euronews, \"OpenAI just changed its principles. Here's what's changing\" (Apr 27, 2026)\n• OpenAI, \"OpenAI Charter\"\n• OpenAI, \"Our principles\" (Apr 26, 2026)\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#OpenAI #AGI #Shorts",
+  "youtube_tags": [
+   "OpenAI",
+   "OpenAI mission",
+   "AGI",
+   "OpenAI charter",
+   "AI safety",
+   "Sam Altman",
+   "superintelligence",
+   "the unhyped"
+  ]
+ }
+}
