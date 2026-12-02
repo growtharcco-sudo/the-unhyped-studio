@@ -1,0 +1,169 @@
+{
+ "id": "032_wooden_mouse",
+ "series": "Quick Fact",
+ "voice": "am_liam",
+ "speed": 1.05,
+ "engine": 5,
+ "phrases": [
+  {
+   "say": "The first computer mouse wasn't plastic. It was a block of wood.",
+   "pause": 0.3
+  },
+  {
+   "say": "Built in nineteen sixty four, at a lab called S R I in California.",
+   "cap": "Built in 1964, at a lab called SRI in California.",
+   "pause": 0.25
+  },
+  {
+   "say": "Inside: two metal wheels at right angles. One tracked left and right, one up and down.",
+   "pause": 0.25
+  },
+  {
+   "say": "Its official name was the X Y position indicator for a display system.",
+   "cap": "Its official name was the X-Y position indicator for a display system.",
+   "pause": 0.5
+  },
+  {
+   "say": "The nickname stuck instead, because the cord came out the back like a tail.",
+   "pause": 0.3
+  },
+  {
+   "say": "My take: the gadget in your hand started as a wooden test.",
+   "pause": 0.25
+  },
+  {
+   "say": "Follow for more. Sources are in the description."
+  }
+ ],
+ "beats": [
+  {
+   "k": "scene",
+   "at": -1,
+   "head": "The first mouse\nwas wood",
+   "hl": "wood",
+   "pose": "point",
+   "prop": {
+    "kind": "big",
+    "text": "1964",
+    "hl": "1964"
+   }
+  },
+  {
+   "k": "scene",
+   "at": 1,
+   "head": "Redwood,\n1964",
+   "hl": "Redwood,",
+   "sub": "Computer History Museum",
+   "pose": "shrug",
+   "bit": "Wood?!"
+  },
+  {
+   "k": "scene",
+   "at": 2,
+   "head": "Two wheels\ninside",
+   "hl": "Two wheels",
+   "sub": "at right angles, one for each direction",
+   "pose": "point",
+   "prop": {
+    "kind": "big",
+    "text": "X + Y",
+    "hl": "X + Y"
+   }
+  },
+  {
+   "k": "scene",
+   "at": 3,
+   "head": "Its real name",
+   "hl": "real name",
+   "sub": "on the 1970 patent",
+   "pose": "sign",
+   "sign": "X-Y INDICATOR"
+  },
+  {
+   "k": "scene",
+   "at": 4,
+   "head": "The cord was\nthe tail",
+   "hl": "tail",
+   "pose": "idle",
+   "bit": "Squeak!"
+  },
+  {
+   "k": "scene",
+   "at": 5,
+   "head": "It started as\na wooden test",
+   "hl": "wooden",
+   "pose": "point",
+   "prop": {
+    "kind": "big",
+    "text": "WOOD",
+    "hl": "WOOD"
+   }
+  },
+  {
+   "k": "scene",
+   "at": 6,
+   "head": "@theunhyped.ai",
+   "hl": "",
+   "sub": "Tech, without the hype.",
+   "pose": "wave",
+   "bit": "Bye!"
+  }
+ ],
+ "cover": {
+  "head": "The first mouse\nwas wood",
+  "hl": "wood",
+  "pose": "point",
+  "bit": "Wood?!"
+ },
+ "sources": [
+  {
+   "claim": "Bill English designed the first computer mouse in 1964, crafted from redwood by the SRI machine shop; patented in 1970",
+   "url": "https://computerhistory.org/sri-mouse-mn052024/",
+   "fetched": "2026-12-03"
+  },
+  {
+   "claim": "Bill English built the first mouse prototype at SRI in 1964; Engelbart named inventor on the patent for the 'X-Y Position Indicator for a Display System', filed 1967, issued 1970",
+   "url": "https://www.sri.com/hoi/computer-mouse-and-interactive-computing/",
+   "fetched": "2026-12-03"
+  },
+  {
+   "claim": "a small wooden block housing two perpendicular metal wheels; one-button prototype built fall 1964; nicknamed mouse because the cord emerged from the back like a tail",
+   "url": "https://ethw.org/Milestones:Invention_of_SRI%27s_Computer_Mouse,_1961-1968",
+   "fetched": "2026-12-03"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "breaking": false,
+  "post_at": "2026-12-03T08:00:00+05:30",
+  "instagram_caption": "The first computer mouse was a block of wood.\n\nEngineer Bill English built it in 1964 at SRI in California, in Douglas Engelbart's lab, from redwood (Computer History Museum). Inside were two metal wheels at right angles, one for each direction, and it had a single button (IEEE).\n\nThe patent, issued in 1970, called it an \"X-Y position indicator for a display system\". The team called it a mouse because the cord came out the back like a tail.\n\nThe lesson: everyday tech often starts as a rough, handmade test.\n\nSource: Computer History Museum; SRI; IEEE ETHW.\n\nWhat would you have named it instead of mouse?\n\n#theunhyped #TechHistory #ComputerMouse #QuickFact #Computers",
+  "youtube_title": "The First Computer Mouse Was Made of Wood",
+  "youtube_description": "The first computer mouse was built in 1964 at SRI in California, from redwood. It used two metal wheels at right angles to track movement, and its patent called it an X-Y position indicator for a display system. The nickname came from the cord, which stuck out the back like a tail.\n\nSources:\n• Computer History Museum, \"CHM Acquires Original SRI Mouse\"\n• SRI International, \"The computer mouse and interactive computing\"\n• IEEE ETHW, \"Milestones: Invention of SRI's Computer Mouse, 1961-1968\"\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#TechHistory #ComputerMouse #Shorts",
+  "youtube_tags": [
+   "computer mouse",
+   "first mouse",
+   "Douglas Engelbart",
+   "Bill English",
+   "SRI",
+   "tech history",
+   "the unhyped"
+  ]
+ },
+ "math": [
+  {
+   "expr": "1964",
+   "expect": "1964",
+   "note": "first mouse prototype built in 1964 (Computer History Museum, SRI)"
+  },
+  {
+   "expr": "2",
+   "expect": "2",
+   "note": "two perpendicular metal wheels (IEEE ETHW milestone)"
+  },
+  {
+   "expr": "1970",
+   "expect": "1970",
+   "note": "patent 3,541,541 X-Y Position Indicator for a Display System, issued 1970 (SRI, ETHW)"
+  }
+ ]
+}

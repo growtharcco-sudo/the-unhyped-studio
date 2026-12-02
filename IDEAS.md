@@ -46,3 +46,4 @@ the October 2026 $2 trillion Nasdaq wipeout.
 - 2026-11-29 028_coffee_pot_webcam: One of the first webcams watched a coffee pot (Quick Fact)
 - 2026-11-29 030_deleted_files_myth: "Deleting a file erases it" (Myth vs Reality)
 - 2026-11-29 031_what_is_a_parameter: What a "parameter" actually is (How It Actually Works)
+- 2026-12-03 032_wooden_mouse: The first computer mouse was made of wood (Quick Fact)
