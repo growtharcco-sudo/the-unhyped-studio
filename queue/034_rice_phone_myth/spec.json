@@ -1,0 +1,178 @@
+{
+ "id": "034_rice_phone_myth",
+ "series": "Myth vs Reality",
+ "voice": "am_liam",
+ "speed": 1.05,
+ "engine": 5,
+ "phrases": [
+  {
+   "say": "Dropped your phone in water? Quick, into a bag of rice?",
+   "pause": 0.3
+  },
+  {
+   "say": "Apple says no. Don't do it.",
+   "pause": 0.3
+  },
+  {
+   "say": "Its support page warns small bits of rice could get inside and damage the phone.",
+   "pause": 0.25
+  },
+  {
+   "say": "Also skip the hair dryer and compressed air, and never poke a cotton swab into the port.",
+   "pause": 0.25
+  },
+  {
+   "say": "Instead, tap it gently against your hand, port facing down.",
+   "pause": 0.25
+  },
+  {
+   "say": "Leave it somewhere dry with some airflow. Wait at least thirty minutes before charging.",
+   "cap": "Leave it somewhere dry with some airflow. Wait at least 30 minutes before charging.",
+   "pause": 0.3
+  },
+  {
+   "say": "My take: the rice trick feels like doing something. Fresh air does more.",
+   "pause": 0.25
+  },
+  {
+   "say": "Follow for more. Sources are in the description."
+  }
+ ],
+ "beats": [
+  {
+   "k": "scene",
+   "at": -1,
+   "head": "Wet phone?\nInto the rice?",
+   "hl": "rice?",
+   "pose": "swipe",
+   "prop": {
+    "kind": "phone",
+    "state": "swipe"
+   }
+  },
+  {
+   "k": "scene",
+   "at": 1,
+   "head": "Apple: no.",
+   "hl": "no.",
+   "size": 130,
+   "pose": "facepalm",
+   "bit": "No rice?!"
+  },
+  {
+   "k": "scene",
+   "at": 2,
+   "head": "Rice bits can\ndamage it",
+   "hl": "damage",
+   "sub": "Apple's support page",
+   "pose": "point",
+   "prop": {
+    "kind": "big",
+    "text": "RICE",
+    "hl": "RICE"
+   }
+  },
+  {
+   "k": "scene",
+   "at": 3,
+   "head": "No heat,\nno swabs",
+   "hl": "No",
+   "pose": "sign",
+   "sign": "NO HEAT"
+  },
+  {
+   "k": "scene",
+   "at": 4,
+   "head": "Tap, port\nfacing down",
+   "hl": "down",
+   "pose": "point",
+   "prop": {
+    "kind": "big",
+    "text": "TAP",
+    "hl": "TAP"
+   }
+  },
+  {
+   "k": "scene",
+   "at": 5,
+   "head": "Air, then\nwait 30 min",
+   "hl": "30 min",
+   "sub": "fully drying can take up to 24 hours",
+   "pose": "shrug",
+   "prop": {
+    "kind": "big",
+    "text": "30 MIN",
+    "hl": "30"
+   }
+  },
+  {
+   "k": "scene",
+   "at": 6,
+   "head": "Skip the rice,\nuse fresh air",
+   "hl": "fresh air",
+   "pose": "idle",
+   "bit": "Myth!"
+  },
+  {
+   "k": "scene",
+   "at": 7,
+   "head": "@theunhyped.ai",
+   "hl": "",
+   "sub": "Tech, without the hype.",
+   "pose": "wave",
+   "bit": "Bye!"
+  }
+ ],
+ "cover": {
+  "head": "Wet phone?\nInto the rice?",
+  "hl": "rice?",
+  "pose": "swipe",
+  "bit": "Myth!"
+ },
+ "sources": [
+  {
+   "claim": "Apple support document: 'Don't put your iPhone in a bag of rice. Doing so could allow small particles of rice to damage your iPhone'; no external heat source or compressed air; no cotton swab or paper towel in the connector; tap gently against your hand with connector facing down; leave in a dry area with some airflow; after at least 30 minutes try charging; up to 24 hours to fully dry",
+   "url": "https://9to5mac.com/2024/02/19/dont-put-a-wet-iphone-into-rice/",
+   "fetched": "2026-12-03"
+  },
+  {
+   "claim": "Apple warns not to dry a wet iPhone in a bag of rice; small particles could damage it; 'It might take up to 24 hours to fully dry'",
+   "url": "https://www.techradar.com/phones/dont-dry-your-wet-iphone-in-a-bag-of-rice-apple-warns-do-this-instead",
+   "fetched": "2026-12-03"
+  },
+  {
+   "claim": "Apple: don't put your wet iPhone in rice; leave it in an open, dry space with airflow; wait at least 30 minutes before charging",
+   "url": "https://www.popsci.com/technology/apple-iphone-rice-disproven/",
+   "fetched": "2026-12-03"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "breaking": false,
+  "post_at": "2026-12-04T08:00:00+05:30",
+  "instagram_caption": "Apple says don't put a wet iPhone in a bag of rice.\n\nIts support page warns that small particles of rice could get in and damage the phone (9to5Mac, TechRadar). Apple also says not to use a hair dryer or compressed air, and not to push a cotton swab or paper towel into the port.\n\nWhat to do instead: tap the phone gently against your hand with the port facing down, leave it somewhere dry with some airflow, and wait at least 30 minutes before charging. It can take up to 24 hours to fully dry.\n\nThe lesson: the rice trick feels like doing something, but fresh air is what Apple recommends.\n\nSource: Apple support, via 9to5Mac, TechRadar and Popular Science.\n\nHave you ever saved a wet phone with rice, or did it die anyway?\n\n#theunhyped #iPhone #TechMyths #PhoneTips #Apple",
+  "youtube_title": "Don't Put Your Wet Phone in Rice: Myth vs Reality",
+  "youtube_description": "Putting a wet phone in rice is one of the best known tech tricks, but Apple's own support page says not to do it, because small particles of rice could damage the phone. Apple says to tap it gently with the port facing down, leave it somewhere dry with airflow, and wait at least 30 minutes before charging.\n\nSources:\n• 9to5Mac, \"Don't put a wet iPhone into rice, says new Apple support document\" (Feb 19, 2024)\n• TechRadar, \"Don't dry your wet iPhone in a bag of rice, Apple warns\" (Feb 22, 2024)\n• Popular Science, \"Do not put your wet iPhone in rice, warns Apple\" (Feb 20, 2024)\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#iPhone #TechMyths #Shorts",
+  "youtube_tags": [
+   "wet phone rice",
+   "iPhone water damage",
+   "phone in rice myth",
+   "Apple support",
+   "tech myths",
+   "phone tips",
+   "the unhyped"
+  ]
+ },
+ "math": [
+  {
+   "expr": "30",
+   "expect": "30",
+   "note": "wait at least 30 minutes before charging (Apple, quoted by 9to5Mac and TechRadar)"
+  },
+  {
+   "expr": "24",
+   "expect": "24",
+   "note": "might take up to 24 hours to fully dry (Apple, quoted by 9to5Mac and TechRadar)"
+  }
+ ]
+}
