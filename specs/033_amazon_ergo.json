@@ -1,0 +1,282 @@
+{
+ "id": "033_amazon_ergo",
+ "series": "What It Means",
+ "voice": "am_liam",
+ "speed": 1.05,
+ "engine": 4,
+ "steps": 4,
+ "phrases": [
+  {
+   "say": "Amazon just released an A I model anyone can download. It's an answer to China's open models.",
+   "cap": "Amazon just released an AI model anyone can download. It's an answer to China's open models.",
+   "pause": 0.3
+  },
+  {
+   "say": "Four things to know. Number four is the real reason.",
+   "cap": "4 things to know. Number 4 is the real reason.",
+   "pause": 0.3
+  },
+  {
+   "say": "One. What it is."
+  },
+  {
+   "say": "It's called Ergo, and it's built for coding and A I agents. The weights are free on Hugging Face.",
+   "cap": "It's called Ergo, and it's built for coding and AI agents. The weights are free on Hugging Face.",
+   "pause": 0.25
+  },
+  {
+   "say": "Amazon's own tests say it beats the open models it tried, but trails the newest closed ones.",
+   "pause": 0.3
+  },
+  {
+   "say": "Two. The price."
+  },
+  {
+   "say": "On Amazon's cloud, one dollar per million tokens in, and three dollars out.",
+   "cap": "On Amazon's cloud, $1 per million tokens in, and $3 out.",
+   "pause": 0.3
+  },
+  {
+   "say": "Three. The speed."
+  },
+  {
+   "say": "Four hundred tokens a second, and a Turbo mode in preview at twenty two hundred.",
+   "cap": "400 tokens a second, and a Turbo mode in preview at 2,200.",
+   "pause": 0.3
+  },
+  {
+   "say": "And four. The real reason.",
+   "pause": 0.4
+  },
+  {
+   "say": "Many U S firms use cheaper Chinese open models, and Washington has reportedly weighed limits on them.",
+   "cap": "Many US firms use cheaper Chinese open models, and Washington has reportedly weighed limits on them.",
+   "pause": 0.3
+  },
+  {
+   "say": "Amazon's Peter DeSantis asked: will I even have access to a non U S model in six months?",
+   "cap": "Amazon's Peter DeSantis asked: will I even have access to a non-US model in six months?",
+   "pause": 0.4
+  },
+  {
+   "say": "My take: in open A I, where a model comes from now matters as much as how smart it is.",
+   "cap": "My take: in open AI, where a model comes from now matters as much as how smart it is.",
+   "pause": 0.3
+  },
+  {
+   "say": "Follow for more. Sources are in the description."
+  }
+ ],
+ "beats": [
+  {
+   "k": "title",
+   "at": -1,
+   "pill": "OPEN WEIGHTS",
+   "lines": [
+    "Amazon's free",
+    "AI model"
+   ],
+   "hl": "free",
+   "size": 150
+  },
+  {
+   "k": "dots",
+   "at": 1,
+   "n": 4,
+   "sub": "#4 is the real reason",
+   "sub_at": [
+    1,
+    0.5
+   ]
+  },
+  {
+   "k": "step",
+   "at": 2,
+   "n": 1,
+   "label": "What it is",
+   "step_no": 1
+  },
+  {
+   "k": "big",
+   "at": 3,
+   "text": "Ergo:\nopen weights",
+   "hl": "open weights",
+   "sub": "download it, run it anywhere",
+   "step_no": 1
+  },
+  {
+   "k": "big",
+   "at": 4,
+   "text": "Not the\nsmartest",
+   "hl": "smartest",
+   "sub": "Amazon: behind top closed models",
+   "step_no": 1
+  },
+  {
+   "k": "step",
+   "at": 5,
+   "n": 2,
+   "label": "The price",
+   "step_no": 2
+  },
+  {
+   "k": "num",
+   "at": 6,
+   "to": 1,
+   "dec": 0,
+   "prefix": "$",
+   "suffix": "",
+   "label": "per million tokens in",
+   "sub": "$3 per million out\nintroductory price",
+   "sub_at": [
+    6,
+    0.5
+   ],
+   "step_no": 2
+  },
+  {
+   "k": "step",
+   "at": 7,
+   "n": 3,
+   "label": "The speed",
+   "step_no": 3
+  },
+  {
+   "k": "swap",
+   "at": 8,
+   "old": "400/s",
+   "new": "2,200/s",
+   "new_at": [
+    8,
+    0.45
+   ],
+   "sub": "Ergo Turbo, limited preview",
+   "sub_at": [
+    8,
+    0.7
+   ],
+   "step_no": 3
+  },
+  {
+   "k": "step",
+   "at": 9,
+   "n": 4,
+   "label": "The real reason",
+   "step_no": 4
+  },
+  {
+   "k": "big",
+   "at": 10,
+   "text": "A US-made\nalternative",
+   "hl": "US-made",
+   "sub": "to Chinese open models",
+   "step_no": 4
+  },
+  {
+   "k": "big",
+   "at": 11,
+   "text": "\"Will I even\nhave access?\"",
+   "hl": "access?\"",
+   "sub": "Peter DeSantis, AWS",
+   "size": 120,
+   "step_no": 4
+  },
+  {
+   "k": "big",
+   "at": 12,
+   "text": "Where it's from\nnow matters",
+   "hl": "from",
+   "sub": "my take",
+   "size": 120,
+   "step_no": 4
+  },
+  {
+   "k": "end",
+   "at": 13,
+   "text": "@theunhyped.ai",
+   "sub": "Tech news. No hype."
+  }
+ ],
+ "cover": {
+  "pill": "OPEN WEIGHTS",
+  "lines": [
+   "Amazon's free",
+   "AI model"
+  ],
+  "hl": "free",
+  "sub": "4 things to know about Ergo",
+  "size": 150
+ },
+ "sources": [
+  {
+   "claim": "AWS unveils Ergo, US-made open-weight model, alternative to Chinese-made AI models amid possible US crackdowns; built for agentic coding and long multi-step tasks; 400 output tokens/s on Trainium3 in Bedrock; Ergo Turbo with Trainium3SR at 2,200 tokens/s per DeSantis",
+   "url": "https://www.techradar.com/pro/aws-unveils-ergo-its-us-made-open-weight-ai-model-as-worries-over-global-crackdown-looms",
+   "fetched": "2026-12-03"
+  },
+  {
+   "claim": "Ergo, a new open-weights agentic reasoning model; $1 per million input tokens and $3 per million output at introductory pricing; 400 tokens/s on Trainium3 in Bedrock; available immediately as open weights on Hugging Face; Trainium3SR reaches 2,200 tokens/s in Ergo Turbo mode",
+   "url": "https://www.investing.com/news/transcripts/aws-at-reinvent-2026-betting-on-the-agentic-cloud-93CH-5059875",
+   "fetched": "2026-12-03"
+  },
+  {
+   "claim": "Peter DeSantis introduced Ergo at re:Invent; weights on Hugging Face; $1/$3 per million tokens; Amazon's internal evaluations show it outperforming open-weight models tested but short of the latest proprietary closed models",
+   "url": "https://finance.yahoo.com/technology/ai/articles/amazon-com-unveils-ergo-ai-031226734.html",
+   "fetched": "2026-12-03"
+  },
+  {
+   "claim": "US buyers flocked to Chinese open models for lower costs; Axios reported Commerce weighed entity-list action, Reuters reported a possible disclosure rule; DeSantis: 'Will I even have access if I use a non-U.S. open-weight model in three months, six months?' (links CNBC)",
+   "url": "https://www.briefs.co/news/amazon-launches-ergo-a-u-s-open-weight-ai-model-for-bedrock/",
+   "fetched": "2026-12-03"
+  }
+ ],
+ "post": {
+  "slot": "news",
+  "breaking": false,
+  "post_at": "2026-12-03T18:30:00+05:30",
+  "instagram_caption": "Amazon just released Ergo, an open-weight AI model anyone can download.\n\nAnnounced at AWS re:Invent in Las Vegas, Ergo is built for coding and AI agents, and its weights are on Hugging Face. On Amazon's Bedrock it costs $1 per million input tokens and $3 per million output at an introductory price, and runs at 400 tokens a second, with a Turbo mode in preview at 2,200 (TechRadar, Investing.com).\n\nAmazon's own tests say it beats the open models it tried but trails the newest closed models. Independent results are still to come.\n\nWhy it matters: many US firms use cheaper Chinese open models, and Washington has reportedly weighed limits on them. Amazon is pitching a US-made alternative.\n\nSources: TechRadar, Investing.com, MarketBeat, Dec 1 to 2, 2026.\n\nWould you trust an open AI model more if you knew where it was made?\n\n#theunhyped #Amazon #AWS #OpenSourceAI #AI",
+  "youtube_title": "Amazon Just Released a Free AI Model: 4 Things to Know",
+  "youtube_description": "Amazon announced Ergo at AWS re:Invent, an open-weight AI model built for coding and AI agents, with its weights free on Hugging Face. On Bedrock it costs $1 per million input tokens and $3 per million output at an introductory price, and runs at 400 tokens a second, with a Turbo preview at 2,200. Amazon's own tests say it beats the open models it tried but trails the newest closed models, and it pitches Ergo as a US-made alternative to Chinese open models. Here's what's known so far.\n\nSources:\n• TechRadar, \"AWS unveils Ergo, its US-made, open-weight AI model as worries over global crackdown looms\" (Dec 2, 2026)\n• Investing.com, \"AWS at re:Invent 2026: betting on the agentic cloud\" (Dec 1, 2026)\n• MarketBeat via Yahoo Finance, \"Amazon.com Unveils Ergo AI Model and Agent Security Tools at AWS re:Invent\" (Dec 1, 2026)\n• Briefs, \"Amazon Launches Ergo, a U.S. Open-weight AI Model for Bedrock and Beyond\" (Dec 1, 2026)\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#Amazon #AI #Shorts",
+  "youtube_tags": [
+   "Amazon Ergo",
+   "AWS re:Invent",
+   "open weights",
+   "open source AI",
+   "Bedrock",
+   "Trainium",
+   "AI news",
+   "the unhyped"
+  ]
+ },
+ "math": [
+  {
+   "expr": "1",
+   "expect": "1",
+   "note": "$1 per million input tokens, introductory pricing (Investing.com re:Invent report; MarketBeat via Yahoo Finance)"
+  },
+  {
+   "expr": "3",
+   "expect": "3",
+   "note": "$3 per million output tokens (same sources)"
+  },
+  {
+   "expr": "400",
+   "expect": "400",
+   "note": "400 tokens per second on Trainium3 in Bedrock (TechRadar, Investing.com)"
+  },
+  {
+   "expr": "2200",
+   "expect": "2200",
+   "note": "Ergo Turbo, limited preview, 2,200 tokens per second on Trainium3SR (TechRadar, Investing.com)"
+  },
+  {
+   "expr": "4",
+   "expect": "4",
+   "note": "four points in the countdown"
+  },
+  {
+   "expr": "6",
+   "expect": "6",
+   "note": "DeSantis: 'in three months, six months?' (Briefs, citing CNBC)"
+  }
+ ]
+}

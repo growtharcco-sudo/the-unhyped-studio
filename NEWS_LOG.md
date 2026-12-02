@@ -11,3 +11,4 @@
 2026-11-25 03:30 IST | news | 021_tidal_ai_ban | Tidal to delete 29M fully AI-generated songs
 2026-11-27 03:17 IST | news | 025_spacex_million_sats | FCC approves 1 million SpaceX data center satellites
 2026-11-29 03:17 IST | news | 029_openai_sues_apple | OpenAI countersues Apple over trade secrets, suppliers
+2026-12-03 03:18 IST | news | 033_amazon_ergo | Amazon releases Ergo, an open-weight US AI model

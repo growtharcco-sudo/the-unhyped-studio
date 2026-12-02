@@ -1,0 +1,18 @@
+{
+ "slot": "news",
+ "breaking": false,
+ "post_at": "2026-12-03T18:30:00+05:30",
+ "instagram_caption": "Amazon just released Ergo, an open-weight AI model anyone can download.\n\nAnnounced at AWS re:Invent in Las Vegas, Ergo is built for coding and AI agents, and its weights are on Hugging Face. On Amazon's Bedrock it costs $1 per million input tokens and $3 per million output at an introductory price, and runs at 400 tokens a second, with a Turbo mode in preview at 2,200 (TechRadar, Investing.com).\n\nAmazon's own tests say it beats the open models it tried but trails the newest closed models. Independent results are still to come.\n\nWhy it matters: many US firms use cheaper Chinese open models, and Washington has reportedly weighed limits on them. Amazon is pitching a US-made alternative.\n\nSources: TechRadar, Investing.com, MarketBeat, Dec 1 to 2, 2026.\n\nWould you trust an open AI model more if you knew where it was made?\n\n#theunhyped #Amazon #AWS #OpenSourceAI #AI",
+ "youtube_title": "Amazon Just Released a Free AI Model: 4 Things to Know",
+ "youtube_description": "Amazon announced Ergo at AWS re:Invent, an open-weight AI model built for coding and AI agents, with its weights free on Hugging Face. On Bedrock it costs $1 per million input tokens and $3 per million output at an introductory price, and runs at 400 tokens a second, with a Turbo preview at 2,200. Amazon's own tests say it beats the open models it tried but trails the newest closed models, and it pitches Ergo as a US-made alternative to Chinese open models. Here's what's known so far.\n\nSources:\n• TechRadar, \"AWS unveils Ergo, its US-made, open-weight AI model as worries over global crackdown looms\" (Dec 2, 2026)\n• Investing.com, \"AWS at re:Invent 2026: betting on the agentic cloud\" (Dec 1, 2026)\n• MarketBeat via Yahoo Finance, \"Amazon.com Unveils Ergo AI Model and Agent Security Tools at AWS re:Invent\" (Dec 1, 2026)\n• Briefs, \"Amazon Launches Ergo, a U.S. Open-weight AI Model for Bedrock and Beyond\" (Dec 1, 2026)\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#Amazon #AI #Shorts",
+ "youtube_tags": [
+  "Amazon Ergo",
+  "AWS re:Invent",
+  "open weights",
+  "open source AI",
+  "Bedrock",
+  "Trainium",
+  "AI news",
+  "the unhyped"
+ ]
+}
