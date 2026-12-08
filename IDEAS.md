@@ -49,3 +49,5 @@ the October 2026 $2 trillion Nasdaq wipeout.
 - 2026-12-03 032_wooden_mouse: The first computer mouse was made of wood (Quick Fact)
 - 2026-12-03 034_rice_phone_myth: "Put a wet phone in rice" (Myth vs Reality)
 - 2026-12-03 035_openai_mission_edits: How OpenAI's mission statement changed, 2016 to 2026 (Road to Superintelligence)
+- 2026-12-09 036_password_change_myth: "Change your password every 90 days" (Myth vs Reality)
+- 2026-12-09 038_first_youtube_video: The first YouTube video is 19 seconds long (Quick Fact)

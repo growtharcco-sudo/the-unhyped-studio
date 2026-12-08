@@ -1,0 +1,129 @@
+{
+ "id": "038_first_youtube_video",
+ "series": "Quick Fact",
+ "style": "stick",
+ "beats": [
+  {
+   "say": "The very first YouTube video is nineteen seconds long. And it's about elephants.",
+   "cap": "The very first YouTube video is 19 seconds long. And it's about elephants.",
+   "pause": 0.3,
+   "show": {
+    "head": "YouTube's first\nvideo: 19 sec",
+    "hl": "19 sec",
+    "pose": "point",
+    "prop": {"kind": "big", "text": "0:19", "hl": "19"}
+   }
+  },
+  {
+   "say": "It went up on April twenty third, two thousand five.",
+   "cap": "It went up on April 23, 2005.",
+   "pause": 0.25,
+   "show": {
+    "head": "April 23,\n2005",
+    "hl": "2005",
+    "pose": "swipe",
+    "prop": {"kind": "phone", "state": "swipe"}
+   }
+  },
+  {
+   "say": "It was posted by one of YouTube's co-founders, Jawed Karim.",
+   "pause": 0.25,
+   "show": {
+    "head": "Uploaded by\na co-founder",
+    "hl": "co-founder",
+    "sub": "Jawed Karim, user \"jawed\"",
+    "pose": "point",
+    "bit": "The boss?"
+   }
+  },
+  {
+   "say": "He's standing at the San Diego Zoo, in front of the elephants.",
+   "pause": 0.25,
+   "show": {
+    "head": "San Diego Zoo",
+    "hl": "Zoo",
+    "sub": "title: \"Me at the zoo\"",
+    "pose": "point",
+    "prop": {"kind": "big", "text": "ZOO", "hl": "ZOO"}
+   }
+  },
+  {
+   "say": "His big observation: they have really, really, really long trunks.",
+   "pause": 0.3,
+   "show": {
+    "head": "The big\nobservation",
+    "hl": "observation",
+    "pose": "sign",
+    "sign": "LONG TRUNKS"
+   }
+  },
+  {
+   "say": "And that's cool. That's the whole video.",
+   "pause": 0.3,
+   "show": {
+    "head": "That's it.",
+    "hl": "it.",
+    "size": 130,
+    "pose": "shrug",
+    "bit": "That's it?!"
+   }
+  },
+  {
+   "say": "My take: the biggest video site on Earth started with a shaky zoo clip.",
+   "pause": 0.25,
+   "show": {
+    "head": "Big things\nstart small",
+    "hl": "small",
+    "pose": "idle",
+    "bit": "Cool!"
+   }
+  },
+  {
+   "say": "Follow for more. Sources are in the description.",
+   "show": {
+    "head": "@theunhyped.ai",
+    "hl": "",
+    "sub": "Tech, without the hype.",
+    "pose": "wave",
+    "bit": "Bye!"
+   }
+  }
+ ],
+ "cover": {
+  "head": "YouTube's first\nvideo: 19 sec",
+  "hl": "19 sec",
+  "pose": "point",
+  "bit": "Elephants?"
+ },
+ "math": [
+  {"expr": "19", "expect": "19", "note": "19-second clip (TIME, FOX 4, ABC7)"},
+  {"expr": "2005", "expect": "2005", "note": "uploaded April 23, 2005 (TIME, ABC7, FOX 4)"},
+  {"expr": "23", "expect": "23", "note": "April 23 (same sources)"}
+ ],
+ "sources": [
+  {
+   "claim": "YouTube co-founder Jawed Karim uploaded the first video on April 23, 2005; the 19-second clip shows him standing in front of elephants at the San Diego Zoo; he says they have 'really, really, really long, um, trunks'",
+   "url": "https://time.com/72892/the-first-youtube-video-was-uploaded-9-years-ago-today",
+   "fetched": "2026-12-09"
+  },
+  {
+   "claim": "'Me at the zoo', uploaded April 23, 2005 under the username 'jawed'; 'The 19-second, heavily pixelated' video; transcript about elephants' long trunks",
+   "url": "https://abc7ny.com/first-youtube-me-at-the-zoo/677165",
+   "fetched": "2026-12-09"
+  },
+  {
+   "claim": "1st YouTube video, 19-second clip at the San Diego Zoo; 'really, really, really long trunks, and that's cool'",
+   "url": "https://www.fox4news.com/news/1st-youtube-video-uploaded-19-years-ago",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "breaking": false,
+  "post_at": "2026-12-10T08:00:00+05:30",
+  "instagram_caption": "The very first YouTube video is 19 seconds long, and it's about elephants.\n\nIt's called \"Me at the zoo\". YouTube co-founder Jawed Karim uploaded it on April 23, 2005, under the username \"jawed\" (TIME, ABC7). He stands in front of the elephants at the San Diego Zoo and notes that they have really, really, really long trunks. And that's cool. That's the whole video.\n\nThe lesson: the biggest video site on Earth started with a shaky 19-second zoo clip.\n\nSource: TIME, ABC7 and FOX 4.\n\nDo you remember the first YouTube video you ever watched?\n\n#theunhyped #YouTube #InternetHistory #TechHistory #QuickFact",
+  "youtube_title": "The First YouTube Video Ever Is 19 Seconds Long",
+  "youtube_description": "The first video ever uploaded to YouTube is \"Me at the zoo\", a 19-second clip posted on April 23, 2005 by co-founder Jawed Karim. He stands in front of the elephants at the San Diego Zoo and points out their really, really, really long trunks. That's the whole video.\n\nSources:\n• TIME, \"The First YouTube Video Was Uploaded 9 Years Ago Today\" (Apr 23, 2014)\n• ABC7, \"First video ever uploaded to YouTube turns 10 years old today\" (Apr 23, 2015)\n• FOX 4, \"The 1st YouTube video ever posted was uploaded 19 years ago\" (2024)\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#YouTube #TechHistory #Shorts",
+  "youtube_tags": ["first YouTube video", "Me at the zoo", "Jawed Karim", "YouTube history", "internet history", "quick fact", "the unhyped"]
+ }
+}
