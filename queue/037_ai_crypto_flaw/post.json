@@ -1,0 +1,18 @@
+{
+ "slot": "news",
+ "breaking": false,
+ "post_at": "2026-12-09T18:30:00+05:30",
+ "instagram_caption": "Two AI labs found a weakness in the math that protects the internet, and now we reportedly know where.\n\nAnthropic and OpenAI said on Dec 5 that, while testing unreleased models, they separately found weaknesses in some of the cryptography that protects the internet. The New York Times now reports it is elliptic-curve cryptography, the kind that also secures Bitcoin, though one source told the paper it only affects a weaker version of the standard (via The Block and Gizmodo).\n\nThe labs say it is not an immediate threat, NIST's post-quantum standards are not affected, and they are not publishing the method. They are moving their own systems to post-quantum encryption by the first half of 2027 and adding safeguards so their models won't help build new attacks.\n\nWhy it matters: nothing is broken today, but the switch to post-quantum encryption just became urgent.\n\nSources: Anthropic and OpenAI joint statement, Dec 5, 2026; The New York Times via The Block and Gizmodo, Dec 7 to 8, 2026.\n\nShould AI labs be allowed to research how to break encryption at all?\n\n#theunhyped #Encryption #CyberSecurity #AI #Anthropic",
+ "youtube_title": "AI Found a Flaw in Internet Encryption: 4 Things to Know",
+ "youtube_description": "Anthropic and OpenAI say that while testing unreleased models they separately found weaknesses in some of the cryptography that protects the internet. The New York Times reports the weakness is in elliptic-curve cryptography, though one source said it only affects a weaker version of the standard. The labs say it is not an immediate threat, post-quantum standards are not affected, and they are moving their own systems to post-quantum encryption by the first half of 2027. Here's what's known so far.\n\nSources:\n• OpenAI and Anthropic, \"Joint statement on recent advances in cryptography\" (Dec 5, 2026)\n• The Block, \"Anthropic, OpenAI discover 'serious' weakness in elliptic-curve cryptography: NYT\" (Dec 8, 2026)\n• Gizmodo, \"Those weaknesses in cryptography due to AI: here's where they reportedly are\" (Dec 7, 2026)\n• AP via WFSB, \"Anthropic says it found theoretical way to crack encryption that protects the internet\" (Nov 30, 2026)\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#Encryption #AI #Shorts",
+ "youtube_tags": [
+  "elliptic curve cryptography",
+  "Anthropic",
+  "OpenAI",
+  "encryption flaw",
+  "post-quantum cryptography",
+  "AI news",
+  "cybersecurity",
+  "the unhyped"
+ ]
+}

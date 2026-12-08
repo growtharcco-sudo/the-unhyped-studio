@@ -1,0 +1,283 @@
+{
+ "id": "037_ai_crypto_flaw",
+ "series": "What It Means",
+ "voice": "am_liam",
+ "speed": 1.05,
+ "engine": 4,
+ "steps": 4,
+ "phrases": [
+  {
+   "say": "Two A I labs found a weakness in the math that protects the internet. Now we know where it reportedly is.",
+   "cap": "Two AI labs found a weakness in the math that protects the internet. Now we know where it reportedly is.",
+   "pause": 0.3
+  },
+  {
+   "say": "Four things to know. Number four is the fix.",
+   "cap": "4 things to know. Number 4 is the fix.",
+   "pause": 0.3
+  },
+  {
+   "say": "One. What's confirmed."
+  },
+  {
+   "say": "Anne throw pick and Open A I say they separately found weaknesses in some of the math that protects the internet.",
+   "cap": "Anthropic and OpenAI say they separately found weaknesses in some of the math that protects the internet.",
+   "pause": 0.25
+  },
+  {
+   "say": "Two. Where it is."
+  },
+  {
+   "say": "The New York Times reports it's in ee lip tick curve encryption, which also secures Bitcoin.",
+   "cap": "The New York Times reports it's in elliptic curve encryption, which also secures Bitcoin.",
+   "pause": 0.25
+  },
+  {
+   "say": "One source told the paper it only affects a weaker version.",
+   "pause": 0.3
+  },
+  {
+   "say": "Three. How dangerous."
+  },
+  {
+   "say": "The labs say it's not an immediate threat, and newer post quantum standards aren't affected.",
+   "pause": 0.3
+  },
+  {
+   "say": "And four. The fix.",
+   "pause": 0.4
+  },
+  {
+   "say": "Both labs are moving their own systems to post quantum encryption by the first half of twenty twenty seven.",
+   "cap": "Both labs are moving their own systems to post-quantum encryption by the first half of 2027.",
+   "pause": 0.3
+  },
+  {
+   "say": "And adding safeguards so their A I won't help build new attacks.",
+   "cap": "And adding safeguards so their AI won't help build new attacks.",
+   "pause": 0.3
+  },
+  {
+   "say": "My take: nothing is broken today, but the upgrade everyone kept postponing just got urgent.",
+   "pause": 0.3
+  },
+  {
+   "say": "Follow for more. Sources are in the description."
+  }
+ ],
+ "beats": [
+  {
+   "k": "title",
+   "at": -1,
+   "pill": "ENCRYPTION",
+   "lines": [
+    "AI found a flaw",
+    "in internet math"
+   ],
+   "hl": "flaw",
+   "size": 130
+  },
+  {
+   "k": "dots",
+   "at": 1,
+   "n": 4,
+   "sub": "#4 is the fix",
+   "sub_at": [
+    1,
+    0.5
+   ]
+  },
+  {
+   "k": "step",
+   "at": 2,
+   "n": 1,
+   "label": "What's confirmed",
+   "step_no": 1
+  },
+  {
+   "k": "big",
+   "at": 3,
+   "text": "Found while\ntesting new AI",
+   "hl": "new AI",
+   "sub": "joint statement, Dec 5",
+   "step_no": 1
+  },
+  {
+   "k": "step",
+   "at": 4,
+   "n": 2,
+   "label": "Where it is",
+   "step_no": 2
+  },
+  {
+   "k": "big",
+   "at": 5,
+   "text": "Elliptic\ncurves",
+   "hl": "curves",
+   "sub": "reported by The New York Times",
+   "step_no": 2
+  },
+  {
+   "k": "big",
+   "at": 6,
+   "text": "A weaker\nversion?",
+   "hl": "weaker",
+   "sub": "one source, not confirmed",
+   "step_no": 2
+  },
+  {
+   "k": "step",
+   "at": 7,
+   "n": 3,
+   "label": "How dangerous",
+   "step_no": 3
+  },
+  {
+   "k": "pair",
+   "at": 8,
+   "left": {
+    "title": "Today",
+    "lines": [
+     "no immediate",
+     "threat"
+    ]
+   },
+   "right": {
+    "title": "New math",
+    "lines": [
+     "not",
+     "affected"
+    ],
+    "hl": true
+   },
+   "right_at": [
+    8,
+    0.3
+   ],
+   "step_no": 3
+  },
+  {
+   "k": "step",
+   "at": 9,
+   "n": 4,
+   "label": "The fix",
+   "step_no": 4
+  },
+  {
+   "k": "swap",
+   "at": 10,
+   "old": "Years out",
+   "new": "H1 2027",
+   "new_at": [
+    10,
+    0.55
+   ],
+   "sub": "their own switch to post-quantum",
+   "sub_at": [
+    10,
+    0.75
+   ],
+   "step_no": 4
+  },
+  {
+   "k": "big",
+   "at": 11,
+   "text": "AI told:\nhands off",
+   "hl": "hands off",
+   "sub": "new safeguards on their models",
+   "step_no": 4
+  },
+  {
+   "k": "big",
+   "at": 12,
+   "text": "The upgrade\njust got urgent",
+   "hl": "urgent",
+   "sub": "my take",
+   "size": 110,
+   "step_no": 4
+  },
+  {
+   "k": "end",
+   "at": 13,
+   "text": "@theunhyped.ai",
+   "sub": "Tech news. No hype."
+  }
+ ],
+ "cover": {
+  "pill": "ENCRYPTION",
+  "lines": [
+   "AI found a flaw",
+   "in internet math"
+  ],
+  "hl": "flaw",
+  "sub": "4 things to know",
+  "size": 130
+ },
+ "sources": [
+  {
+   "claim": "Joint statement, Dec 5, 2026: 'researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet' while testing unreleased models; 'do not affect NIST's post-quantum standards and they aren't an immediate threat to the public'; not publishing methods; migration of own systems brought forward 'from several years out to the first half of 2027'; increasing safeguards so models don't help develop new attacks on widely used cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "fetched": "2026-12-09"
+  },
+  {
+   "claim": "Same joint statement on Anthropic's site; reported to the US government, referred to in its Dec 2 announcement",
+   "url": "https://anthropic.com/news/joint-statement-cryptography",
+   "fetched": "2026-12-09"
+  },
+  {
+   "claim": "NYT (Dec 7): Anthropic and OpenAI found a serious mathematical attack on elliptic-curve cryptography; Anthropic identified it in October, OpenAI replicated in November; severity could not be determined; one source said it only affects a weaker version of the standard; ECC is the standard used by Bitcoin and Ethereum",
+   "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+   "fetched": "2026-12-09"
+  },
+  {
+   "claim": "The New York Times, citing people with knowledge of the matter, says the weakness is in elliptic-curve cryptography; the math still hasn't been revealed",
+   "url": "https://gizmodo.com/those-weaknesses-in-cryptography-due-to-ai-heres-where-they-reportedly-are-2000850087",
+   "fetched": "2026-12-09"
+  },
+  {
+   "claim": "AP, Nov 30: Anthropic says its models identified a new theoretical method on math problems used for encryption; findings 'cannot currently be exploited to carry out practical attacks'",
+   "url": "https://www.wfsb.com/2026/12/01/anthropic-says-it-found-theoretical-way-crack-encryption-that-protects-internet/?outputType=amp",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "post": {
+  "slot": "news",
+  "breaking": false,
+  "post_at": "2026-12-09T18:30:00+05:30",
+  "instagram_caption": "Two AI labs found a weakness in the math that protects the internet, and now we reportedly know where.\n\nAnthropic and OpenAI said on Dec 5 that, while testing unreleased models, they separately found weaknesses in some of the cryptography that protects the internet. The New York Times now reports it is elliptic-curve cryptography, the kind that also secures Bitcoin, though one source told the paper it only affects a weaker version of the standard (via The Block and Gizmodo).\n\nThe labs say it is not an immediate threat, NIST's post-quantum standards are not affected, and they are not publishing the method. They are moving their own systems to post-quantum encryption by the first half of 2027 and adding safeguards so their models won't help build new attacks.\n\nWhy it matters: nothing is broken today, but the switch to post-quantum encryption just became urgent.\n\nSources: Anthropic and OpenAI joint statement, Dec 5, 2026; The New York Times via The Block and Gizmodo, Dec 7 to 8, 2026.\n\nShould AI labs be allowed to research how to break encryption at all?\n\n#theunhyped #Encryption #CyberSecurity #AI #Anthropic",
+  "youtube_title": "AI Found a Flaw in Internet Encryption: 4 Things to Know",
+  "youtube_description": "Anthropic and OpenAI say that while testing unreleased models they separately found weaknesses in some of the cryptography that protects the internet. The New York Times reports the weakness is in elliptic-curve cryptography, though one source said it only affects a weaker version of the standard. The labs say it is not an immediate threat, post-quantum standards are not affected, and they are moving their own systems to post-quantum encryption by the first half of 2027. Here's what's known so far.\n\nSources:\n• OpenAI and Anthropic, \"Joint statement on recent advances in cryptography\" (Dec 5, 2026)\n• The Block, \"Anthropic, OpenAI discover 'serious' weakness in elliptic-curve cryptography: NYT\" (Dec 8, 2026)\n• Gizmodo, \"Those weaknesses in cryptography due to AI: here's where they reportedly are\" (Dec 7, 2026)\n• AP via WFSB, \"Anthropic says it found theoretical way to crack encryption that protects the internet\" (Nov 30, 2026)\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#Encryption #AI #Shorts",
+  "youtube_tags": [
+   "elliptic curve cryptography",
+   "Anthropic",
+   "OpenAI",
+   "encryption flaw",
+   "post-quantum cryptography",
+   "AI news",
+   "cybersecurity",
+   "the unhyped"
+  ]
+ },
+ "math": [
+  {
+   "expr": "4",
+   "expect": "4",
+   "note": "four points in the countdown"
+  },
+  {
+   "expr": "5",
+   "expect": "5",
+   "note": "joint statement dated Dec 5, 2026 (Anthropic, OpenAI)"
+  },
+  {
+   "expr": "2027",
+   "expect": "2027",
+   "note": "labs bringing their own migration forward 'from several years out to the first half of 2027' (joint statement)"
+  },
+  {
+   "expr": "2",
+   "expect": "2",
+   "note": "two labs: Anthropic and OpenAI"
+  }
+ ]
+}
