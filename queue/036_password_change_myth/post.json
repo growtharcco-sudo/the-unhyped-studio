@@ -1,0 +1,17 @@
+{
+ "slot": "morning",
+ "breaking": false,
+ "post_at": "2026-12-09T08:00:00+05:30",
+ "instagram_caption": "Changing your password every 90 days is a myth, says the US standards agency NIST.\n\nNIST's digital identity rules, SP 800-63B-4, finalized in July 2025, say services shall not require people to change passwords periodically. A change is required only when there is evidence the password has been compromised. The same rules ban requirements like mixing in symbols and capital letters.\n\nWhat NIST does require: length. A password used on its own must be at least 15 characters, it must be checked against a list of common and breached passwords, and password managers must be allowed.\n\nThe lesson: a long, unique passphrase you keep beats a short one you keep changing.\n\nSource: NIST SP 800-63B-4, July 2025.\n\nDoes your workplace still make you change your password every few months?\n\n#theunhyped #CyberSecurity #Passwords #TechMyths #NIST",
+ "youtube_title": "Changing Your Password Every 90 Days? NIST Says Stop",
+ "youtube_description": "Many workplaces still force a new password every 90 days, but NIST's digital identity guidelines, finalized in July 2025, say services shall not require periodic password changes. A change is required only when there is evidence a password was compromised, and composition rules like mandatory symbols are out too. What NIST asks for instead is length: at least 15 characters for a password used on its own.\n\nSources:\n• NIST, SP 800-63B-4, \"Digital Identity Guidelines: Authentication and Authenticator Management\" (Jul 31, 2025)\n• NIST, SP 800-63B-4 Section 3.1.1.2, Password Verifiers (pages.nist.gov)\n• Enzoic, \"NIST SP 800-63B Rev 4\" (Sep 25, 2025)\n• Dark Reading, \"NIST Drops Password Complexity, Mandatory Reset Rules\" (Sep 25, 2024)\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#CyberSecurity #Passwords #Shorts",
+ "youtube_tags": [
+  "password change",
+  "NIST password guidelines",
+  "SP 800-63B",
+  "password myth",
+  "cybersecurity",
+  "passphrase",
+  "the unhyped"
+ ]
+}
