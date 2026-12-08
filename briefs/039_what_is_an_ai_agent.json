@@ -1,0 +1,205 @@
+{
+ "id": "039_what_is_an_ai_agent",
+ "series": "How It Actually Works",
+ "style": "stick",
+ "beats": [
+  {
+   "say": "An A I agent isn't a robot. It's mostly a chat bot, running in a loop.",
+   "cap": "An AI agent isn't a robot. It's mostly a chatbot, running in a loop.",
+   "pause": 0.3,
+   "show": {
+    "head": "An AI agent is\njust a loop?",
+    "hl": "loop?",
+    "pose": "shrug",
+    "prop": {
+     "kind": "big",
+     "text": "LOOP",
+     "hl": "LOOP"
+    }
+   }
+  },
+  {
+   "say": "A normal chat bot answers you once, and then it stops.",
+   "pause": 0.25,
+   "show": {
+    "head": "Chatbot:\nanswer, stop",
+    "hl": "stop",
+    "pose": "swipe",
+    "prop": {
+     "kind": "phone",
+     "state": "standby"
+    }
+   },
+   "cap": "A normal chatbot answers you once, and then it stops."
+  },
+  {
+   "say": "An agent gets tools. It can search, run code, or open files.",
+   "pause": 0.25,
+   "show": {
+    "head": "Agent: add\ntools",
+    "hl": "tools",
+    "pose": "point",
+    "prop": {
+     "kind": "drains",
+     "items": [
+      [
+       "wifi",
+       "Search"
+      ],
+      [
+       "bolt",
+       "Run code"
+      ],
+      [
+       "note",
+       "Files"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "say": "Then it acts, checks the result, and decides its next step. Again and again.",
+   "pause": 0.25,
+   "show": {
+    "head": "Act, check,\nrepeat",
+    "hl": "repeat",
+    "pose": "point",
+    "bit": "Again?"
+   }
+  },
+  {
+   "say": "That's close to the definition from Anne throw pick: L L Ms using tools based on feedback, in a loop.",
+   "cap": "That's close to the definition from Anthropic: LLMs using tools based on feedback, in a loop.",
+   "pause": 0.3,
+   "show": {
+    "head": "Anthropic:\n\"in a loop\"",
+    "hl": "loop\"",
+    "pose": "sign",
+    "sign": "IN A LOOP"
+   }
+  },
+  {
+   "say": "The real difference: the model picks its own steps, instead of following a fixed script.",
+   "pause": 0.3,
+   "show": {
+    "head": "It picks its\nown steps",
+    "hl": "own steps",
+    "pose": "idle",
+    "bit": "Whoa."
+   }
+  },
+  {
+   "say": "That freedom has a cost. Anne throw pick warns of higher bills, and errors that add up.",
+   "pause": 0.25,
+   "show": {
+    "head": "The catch",
+    "hl": "catch",
+    "size": 120,
+    "sub": "higher costs, compounding errors",
+    "pose": "facepalm",
+    "prop": {
+     "kind": "big",
+     "text": "$$$",
+     "hl": "$$$"
+    }
+   },
+   "cap": "That freedom has a cost. Anthropic warns of higher bills, and errors that add up."
+  },
+  {
+   "say": "So builders add brakes: a cap on the number of steps, and pauses for a human to check.",
+   "pause": 0.25,
+   "show": {
+    "head": "Add brakes",
+    "hl": "brakes",
+    "pose": "point",
+    "prop": {
+     "kind": "settings",
+     "path": "Agent > Limits",
+     "rows": [
+      "Max steps",
+      "Human check",
+      "Test sandbox"
+     ]
+    }
+   }
+  },
+  {
+   "say": "And the advice: start with the simplest setup, and only add complexity when it's needed.",
+   "pause": 0.3,
+   "show": {
+    "head": "Simplest\nfirst",
+    "hl": "Simplest",
+    "pose": "shrug",
+    "bit": "Noted!"
+   }
+  },
+  {
+   "say": "My take: an agent isn't magic. It's a model, some tools, and a loop with brakes.",
+   "pause": 0.3,
+   "show": {
+    "head": "Model, tools,\nloop, brakes",
+    "hl": "brakes",
+    "pose": "idle",
+    "bit": "That's it?"
+   }
+  },
+  {
+   "say": "Follow for more. Sources are in the description.",
+   "show": {
+    "head": "@theunhyped.ai",
+    "hl": "",
+    "sub": "Tech, without the hype.",
+    "pose": "wave",
+    "bit": "Bye!"
+   }
+  }
+ ],
+ "cover": {
+  "head": "An AI agent is\njust a loop?",
+  "hl": "loop?",
+  "pose": "shrug",
+  "bit": "Really?"
+ },
+ "math": [
+  {
+   "expr": "2024",
+   "expect": "2024",
+   "note": "Anthropic, 'Building effective agents', published Dec 19, 2024"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Anthropic: agents are 'systems where LLMs dynamically direct their own processes and tool usage'; workflows use 'predefined code paths'; agents 'are typically just LLMs using tools based on environmental feedback in a loop'; 'higher costs, and the potential for compounding errors'; 'extensive testing in sandboxed environments'; 'stopping conditions (such as a maximum number of iterations)'; 'pause for human feedback at checkpoints'; 'finding the simplest solution possible, and only increasing complexity when needed'",
+   "url": "https://www.anthropic.com/research/building-effective-agents",
+   "fetched": "2026-12-09"
+  },
+  {
+   "claim": "LangChain: 'An AI agent is a large language model running in a loop'; 'a system that uses a large language model to decide the control flow of an application'; human-in-the-loop controls that pause the agent for approval",
+   "url": "https://langchain.com/blog/what-is-an-agent",
+   "fetched": "2026-12-09"
+  },
+  {
+   "claim": "Simon Willison on Anthropic's definition of agents: 'That's a definition I can live with!'",
+   "url": "https://simonwillison.net/2024/Dec/20/building-effective-agents",
+   "fetched": "2026-12-09"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "breaking": false,
+  "post_at": "2026-12-10T23:30:00+05:30",
+  "instagram_caption": "An AI agent isn't a robot. It's mostly a chatbot, running in a loop.\n\nA normal chatbot answers once and stops. An agent gets tools, like search or running code, and works in a loop: act, check the result, decide the next step. Anthropic's own guide describes agents as LLMs using tools based on environmental feedback in a loop, where the model directs its own steps instead of following a fixed script.\n\nThe catch, by Anthropic's account: higher costs and errors that compound. So builders add brakes, like a maximum number of steps and checkpoints where a human reviews the work, and test in sandboxes first.\n\nThe lesson: an agent isn't magic. It's a model, some tools, and a loop with brakes.\n\nSource: Anthropic, \"Building effective agents\"; LangChain, \"What is an agent\".\n\nWould you let an AI agent act on your behalf without checking each step?\n\n#theunhyped #AIAgents #AI #HowItWorks #LLM",
+  "youtube_title": "What an AI Agent Actually Is, in Under a Minute",
+  "youtube_description": "\"AI agent\" is everywhere, but the idea is simpler than it sounds. A chatbot answers once and stops; an agent gets tools and runs in a loop, acting, checking the result and deciding its next step. Anthropic describes agents as LLMs using tools based on environmental feedback in a loop, and warns of higher costs and compounding errors, which is why builders add step limits and human checkpoints.\n\nSources:\n• Anthropic, \"Building effective agents\" (Dec 19, 2024)\n• LangChain, \"What is an agent?\" (Jul 31, 2026)\n• Simon Willison, \"Building effective agents\" (Dec 20, 2024)\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#AIAgents #AI #Shorts",
+  "youtube_tags": [
+   "AI agent",
+   "what is an AI agent",
+   "agentic AI",
+   "LLM",
+   "AI explained",
+   "how it works",
+   "the unhyped"
+  ]
+ }
+}

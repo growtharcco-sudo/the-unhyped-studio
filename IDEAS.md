@@ -11,7 +11,6 @@ the October 2026 $2 trillion Nasdaq wipeout.
 | Series | Hook | Check against |
 |---|---|---|
 | Huge Claim, Checked | "A bigger model is always smarter" | scaling papers, recent small-model results |
-| How It Actually Works | What an AI agent actually is (and isn't) | vendor docs, a real agent product |
 | Road to Superintelligence | When AI improves itself: what's real today | lab publications, Flint follow-ups |
 | How It Actually Works | How end-to-end encryption works, in one picture | Signal protocol docs, WhatsApp white paper |
 | Road to Superintelligence | What the big AI labs say their goal is, in their own words | OpenAI Charter, DeepMind, Anthropic sites |
@@ -51,3 +50,4 @@ the October 2026 $2 trillion Nasdaq wipeout.
 - 2026-12-03 035_openai_mission_edits: How OpenAI's mission statement changed, 2016 to 2026 (Road to Superintelligence)
 - 2026-12-09 036_password_change_myth: "Change your password every 90 days" (Myth vs Reality)
 - 2026-12-09 038_first_youtube_video: The first YouTube video is 19 seconds long (Quick Fact)
+- 2026-12-09 039_what_is_an_ai_agent: What an AI agent actually is (How It Actually Works)

@@ -1,0 +1,17 @@
+{
+ "slot": "evening",
+ "breaking": false,
+ "post_at": "2026-12-10T23:30:00+05:30",
+ "instagram_caption": "An AI agent isn't a robot. It's mostly a chatbot, running in a loop.\n\nA normal chatbot answers once and stops. An agent gets tools, like search or running code, and works in a loop: act, check the result, decide the next step. Anthropic's own guide describes agents as LLMs using tools based on environmental feedback in a loop, where the model directs its own steps instead of following a fixed script.\n\nThe catch, by Anthropic's account: higher costs and errors that compound. So builders add brakes, like a maximum number of steps and checkpoints where a human reviews the work, and test in sandboxes first.\n\nThe lesson: an agent isn't magic. It's a model, some tools, and a loop with brakes.\n\nSource: Anthropic, \"Building effective agents\"; LangChain, \"What is an agent\".\n\nWould you let an AI agent act on your behalf without checking each step?\n\n#theunhyped #AIAgents #AI #HowItWorks #LLM",
+ "youtube_title": "What an AI Agent Actually Is, in Under a Minute",
+ "youtube_description": "\"AI agent\" is everywhere, but the idea is simpler than it sounds. A chatbot answers once and stops; an agent gets tools and runs in a loop, acting, checking the result and deciding its next step. Anthropic describes agents as LLMs using tools based on environmental feedback in a loop, and warns of higher costs and compounding errors, which is why builders add step limits and human checkpoints.\n\nSources:\n• Anthropic, \"Building effective agents\" (Dec 19, 2024)\n• LangChain, \"What is an agent?\" (Jul 31, 2026)\n• Simon Willison, \"Building effective agents\" (Dec 20, 2024)\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#AIAgents #AI #Shorts",
+ "youtube_tags": [
+  "AI agent",
+  "what is an AI agent",
+  "agentic AI",
+  "LLM",
+  "AI explained",
+  "how it works",
+  "the unhyped"
+ ]
+}
