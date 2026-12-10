@@ -13,3 +13,4 @@
 2026-11-29 03:17 IST | news | 029_openai_sues_apple | OpenAI countersues Apple over trade secrets, suppliers
 2026-12-03 03:18 IST | news | 033_amazon_ergo | Amazon releases Ergo, an open-weight US AI model
 2026-12-09 03:22 IST | news | 037_ai_crypto_flaw | AI labs' encryption flaw reportedly in elliptic curves
+2026-12-11 03:18 IST | news | 041_nvidia_late_filing | Nvidia files late 10-Q, Huang salary cut to $1

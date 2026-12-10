@@ -1,0 +1,259 @@
+{
+ "id": "041_nvidia_late_filing",
+ "series": "What It Means",
+ "style": "keynote",
+ "beats": [
+  {
+   "say": "Nvidia just cut C E O Jensen Huang to a one dollar salary.",
+   "cap": "Nvidia just cut CEO Jensen Huang to a $1 salary.",
+   "pause": 0.3,
+   "show": {
+    "kind": "hook",
+    "pill": "NVIDIA",
+    "lines": [
+     "Huang's salary:",
+     "$1 a year"
+    ],
+    "hl": "$1",
+    "size": 130
+   }
+  },
+  {
+   "say": "Four things to know. Number four is the twist.",
+   "cap": "4 things to know. Number 4 is the twist.",
+   "pause": 0.3,
+   "show": {
+    "kind": "countdown",
+    "n": 4,
+    "sub": "#4 is the twist"
+   }
+  },
+  {
+   "say": "One. It was late.",
+   "show": {
+    "kind": "step",
+    "n": 1,
+    "label": "It was late"
+   }
+  },
+  {
+   "say": "Nvidia filed its quarterly report Wednesday, less than an hour before the deadline, ax ee oss reports.",
+   "pause": 0.25,
+   "show": {
+    "kind": "statement",
+    "text": "Filed with\nunder an hour left",
+    "hl": "under an hour",
+    "sub": "Axios, Dec 9"
+   },
+   "cap": "Nvidia filed its quarterly report Wednesday, less than an hour before the deadline, Axios reports."
+  },
+  {
+   "say": "It cites material weaknesses in its financial reporting controls.",
+   "pause": 0.3,
+   "show": {
+    "kind": "statement",
+    "text": "\"Material\nweaknesses\"",
+    "hl": "weaknesses",
+    "sub": "in its financial reporting controls"
+   }
+  },
+  {
+   "say": "Two. The pay cut.",
+   "show": {
+    "kind": "step",
+    "n": 2,
+    "label": "The pay cut"
+   }
+  },
+  {
+   "say": "Huang now gets a base salary of one dollar, through fiscal twenty twenty eight.",
+   "cap": "Huang now gets a base salary of $1, through fiscal 2028.",
+   "pause": 0.25,
+   "show": {
+    "kind": "swap",
+    "old": "Salary",
+    "new": "$1",
+    "new_at": 0.5,
+    "sub": "through fiscal 2028",
+    "sub_at": 0.75
+   }
+  },
+  {
+   "say": "When he resigned in November, he forfeited about a hundred eighty nine million dollars in un vested stock.",
+   "cap": "When he resigned in November, he forfeited about $189 million in unvested stock.",
+   "pause": 0.3,
+   "show": {
+    "kind": "number",
+    "to": 189,
+    "prefix": "$",
+    "suffix": "M",
+    "label": "stock he forfeited",
+    "sub": "Nvidia 8-K filing"
+   }
+  },
+  {
+   "say": "Three. The business.",
+   "show": {
+    "kind": "step",
+    "n": 3,
+    "label": "The business"
+   }
+  },
+  {
+   "say": "Revenue last quarter: one hundred fifteen point eight billion dollars, double a year earlier.",
+   "cap": "Revenue last quarter: $115.8 billion, double a year earlier.",
+   "pause": 0.3,
+   "show": {
+    "kind": "number",
+    "to": 115.8,
+    "dec": 1,
+    "prefix": "$",
+    "suffix": "B",
+    "label": "quarterly revenue",
+    "sub": "2x a year earlier"
+   }
+  },
+  {
+   "say": "And four. The twist.",
+   "pause": 0.4,
+   "show": {
+    "kind": "step",
+    "n": 4,
+    "label": "The twist"
+   }
+  },
+  {
+   "say": "Four top executives get fifteen million dollars each in retention stock.",
+   "cap": "Four top executives get $15 million each in retention stock.",
+   "pause": 0.25,
+   "show": {
+    "kind": "statement",
+    "text": "4 executives,\n$15M each",
+    "hl": "$15M each",
+    "sub": "retention stock, over two years"
+   }
+  },
+  {
+   "say": "Plus twenty million for Colette Kress, who was interim C E O.",
+   "cap": "Plus $20 million for Colette Kress, who was interim CEO.",
+   "pause": 0.3,
+   "show": {
+    "kind": "statement",
+    "text": "+$20M\nfor Kress",
+    "hl": "+$20M",
+    "sub": "for her stint as interim CEO"
+   }
+  },
+  {
+   "say": "My take: a one dollar salary is a signal, but fixing those controls is the real test.",
+   "pause": 0.3,
+   "show": {
+    "kind": "statement",
+    "text": "The real test:\nthe controls",
+    "hl": "the controls",
+    "sub": "my take",
+    "size": 110
+   }
+  },
+  {
+   "say": "Follow for more. Sources are in the description.",
+   "show": {
+    "kind": "ending",
+    "text": "@theunhyped.ai",
+    "sub": "Tech news. No hype."
+   }
+  }
+ ],
+ "cover": {
+  "pill": "NVIDIA",
+  "lines": [
+   "Huang's salary:",
+   "$1 a year"
+  ],
+  "hl": "$1",
+  "sub": "4 things to know",
+  "size": 130
+ },
+ "math": [
+  {
+   "expr": "1",
+   "expect": "1",
+   "note": "Huang's base salary reduced to $1 through the end of fiscal 2028 (Nvidia 8-K, signed Dec 9, 2026)"
+  },
+  {
+   "expr": "2028",
+   "expect": "2028",
+   "note": "salary cut runs through fiscal year 2028 (Nvidia 8-K)"
+  },
+  {
+   "expr": "189",
+   "expect": "189",
+   "note": "unvested equity forfeited on Nov 11, 2026 resignation, approx $189 million (Nvidia 8-K)"
+  },
+  {
+   "expr": "round(115844 / 1000, 1)",
+   "expect": "115.8",
+   "note": "Q3 FY2027 revenue $115,844 million (Nvidia 10-Q, quarter ended Oct 25, 2026)"
+  },
+  {
+   "expr": "round(115844 / 57006)",
+   "expect": "2",
+   "note": "vs $57,006 million a year earlier: about double (10-Q)"
+  },
+  {
+   "expr": "15",
+   "expect": "15",
+   "note": "retention RSUs, $15,000,000 target value each, to Kress, Parker, Shoquist, Teter, vesting over two years (8-K)"
+  },
+  {
+   "expr": "4",
+   "expect": "4",
+   "note": "four executives get the $15M retention awards (8-K); also four points in the countdown"
+  },
+  {
+   "expr": "20",
+   "expect": "20",
+   "note": "Kress: RSUs with $20,000,000 target value for her work as Interim CEO in November 2026 (8-K)"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Nvidia Form 8-K (event Dec 7, signed Dec 9, 2026): Huang resigned Nov 11, 2026 and 'forfeited all equity awards that were unvested, valued at approximately $189 million'; base salary reduced to $1 'through the end of the Company's fiscal year 2028'; retention RSUs with $15,000,000 target value each to Colette Kress, Nicholas Parker, Debora Shoquist, Timothy Teter, vesting quarterly over two years; Kress also $250,000 stipend and RSUs with $20,000,000 target value for her work as Interim CEO",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000100/nvda-20261207.htm",
+   "fetched": "2026-12-11"
+  },
+  {
+   "claim": "Nvidia Form 10-Q, quarter ended Oct 25, 2026: revenue $115,844 million vs $57,006 million a year earlier; net income $65,287 million",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+   "fetched": "2026-12-11"
+  },
+  {
+   "claim": "Axios (Dec 9, 2026): Nvidia 'filed its eagerly awaited quarterly financials report Wednesday less than an hour before it was due'; had identified 'material weaknesses in its internal control over financial reporting'; Huang's salary to $1 a year; $15M equity awards to four senior executives, another $20M in shares for Kress",
+   "url": "https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed",
+   "fetched": "2026-12-11"
+  },
+  {
+   "claim": "Reuters via MarketScreener (Dec 9, 2026): 'Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay'; delay stemmed from material weaknesses in financial reporting controls; Huang forfeited unvested equity worth about $189 million; shares rose as much as 3% in extended trade",
+   "url": "https://www.marketscreener.com/news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huang-s-pay-ce7850dbdd8ef123",
+   "fetched": "2026-12-11"
+  }
+ ],
+ "post": {
+  "slot": "news",
+  "breaking": false,
+  "post_at": "2026-12-11T18:30:00+05:30",
+  "instagram_caption": "Nvidia has cut Jensen Huang's base salary to $1 a year, through fiscal 2028.\n\nThe pay cut is in filings Nvidia made on Wednesday, including its delayed quarterly report, which Axios says landed less than an hour before the deadline. Nvidia cites material weaknesses in its financial reporting controls. Its 8-K says Huang forfeited about $189 million in unvested stock when he resigned in November, while four top executives get $15 million each in retention stock and interim CEO Colette Kress gets $20 million more.\n\nThe business itself is not the problem: quarterly revenue was $115.8 billion, about double a year earlier. Shares rose as much as 3% after hours, Reuters reports. What comes next depends on how fast Nvidia fixes those controls.\n\nWhy it matters: a $1 salary is a signal, but the controls are the real test.\n\nSources: Nvidia 8-K and 10-Q; Axios and Reuters, Dec 9, 2026.\n\nIs a $1 salary real accountability, or just optics?\n\n#theunhyped #Nvidia #JensenHuang #TechNews #AI",
+  "youtube_title": "Nvidia Cuts Jensen Huang's Salary to $1: 4 Things to Know",
+  "youtube_description": "Nvidia filed its delayed quarterly report on Wednesday, citing material weaknesses in its financial reporting controls, and cut CEO Jensen Huang's base salary to $1 through fiscal 2028. Huang forfeited about $189 million in unvested stock when he resigned in November, while four top executives get $15 million each in retention stock and interim CEO Colette Kress gets $20 million more. Quarterly revenue was $115.8 billion, about double a year earlier. Here's what's known so far.\n\nSources:\n• Nvidia, Form 8-K (Dec 9, 2026)\n• Nvidia, Form 10-Q for the quarter ended Oct 25, 2026 (Dec 9, 2026)\n• Axios, \"Nvidia just filed its delayed quarterly financial report\" (Dec 9, 2026)\n• Reuters, \"Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay\" (Dec 9, 2026)\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#Nvidia #TechNews #Shorts",
+  "youtube_tags": [
+   "Nvidia",
+   "Jensen Huang",
+   "Nvidia 10-Q",
+   "Huang salary",
+   "Colette Kress",
+   "tech news",
+   "AI chips",
+   "the unhyped"
+  ]
+ }
+}
