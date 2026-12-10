@@ -52,3 +52,4 @@ the October 2026 $2 trillion Nasdaq wipeout.
 - 2026-12-09 038_first_youtube_video: The first YouTube video is 19 seconds long (Quick Fact)
 - 2026-12-09 039_what_is_an_ai_agent: What an AI agent actually is (How It Actually Works)
 - 2026-12-11 040_gates_640k_myth: "Bill Gates said 640K is enough" (Myth vs Reality)
+- 2026-12-11 042_first_website: The first website is still online, info.cern.ch (Quick Fact)

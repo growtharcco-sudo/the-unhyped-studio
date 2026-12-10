@@ -1,0 +1,187 @@
+{
+ "id": "042_first_website",
+ "series": "Quick Fact",
+ "voice": "am_liam",
+ "speed": 1.05,
+ "engine": 5,
+ "phrases": [
+  {
+   "say": "The world's first website is still online, and you can visit it today.",
+   "pause": 0.3
+  },
+  {
+   "say": "It ran on Tim Burners Lee's computer at CERN, the physics lab.",
+   "cap": "It ran on Tim Berners-Lee's computer at CERN, the physics lab.",
+   "pause": 0.25
+  },
+  {
+   "say": "Its topic? The web itself.",
+   "pause": 0.55
+  },
+  {
+   "say": "It was introduced to the world on August sixth, nineteen ninety one.",
+   "cap": "It was introduced to the world on August 6, 1991.",
+   "pause": 0.25
+  },
+  {
+   "say": "The computer had a handwritten label: This machine is a server. Do not power it down!",
+   "cap": "The computer had a handwritten label: \"This machine is a server. DO NOT POWER IT DOWN!!\"",
+   "pause": 0.3
+  },
+  {
+   "say": "In twenty thirteen, CERN put the pages back at their original address.",
+   "cap": "In 2013, CERN put the pages back at their original address.",
+   "pause": 0.3
+  },
+  {
+   "say": "My take: the whole web started with one site explaining the web.",
+   "pause": 0.25
+  },
+  {
+   "say": "Follow for more. Sources are in the description."
+  }
+ ],
+ "beats": [
+  {
+   "k": "scene",
+   "at": -1,
+   "head": "The first website\nis still online",
+   "hl": "still online",
+   "pose": "point",
+   "prop": {
+    "kind": "big",
+    "text": "info.cern.ch",
+    "hl": "cern"
+   }
+  },
+  {
+   "k": "scene",
+   "at": 1,
+   "head": "Built at CERN",
+   "hl": "CERN",
+   "sub": "by Tim Berners-Lee",
+   "pose": "idle",
+   "bit": "Hello, web!"
+  },
+  {
+   "k": "scene",
+   "at": 2,
+   "head": "Its topic:\nthe web itself",
+   "hl": "the web itself",
+   "pose": "shrug",
+   "bit": "So meta."
+  },
+  {
+   "k": "scene",
+   "at": 3,
+   "head": "Aug 6, 1991",
+   "hl": "1991",
+   "pose": "point",
+   "prop": {
+    "kind": "big",
+    "text": "1991",
+    "hl": "1991"
+   }
+  },
+  {
+   "k": "scene",
+   "at": 4,
+   "head": "\"DO NOT POWER\nIT DOWN!!\"",
+   "hl": "DO NOT",
+   "pose": "sign",
+   "sign": "SERVER"
+  },
+  {
+   "k": "scene",
+   "at": 5,
+   "head": "Restored\nin 2013",
+   "hl": "2013",
+   "pose": "wave",
+   "bit": "Still here!"
+  },
+  {
+   "k": "scene",
+   "at": 6,
+   "head": "It started\nwith one site",
+   "hl": "one site",
+   "pose": "idle",
+   "bit": "Quick fact!"
+  },
+  {
+   "k": "scene",
+   "at": 7,
+   "head": "@theunhyped.ai",
+   "hl": "",
+   "sub": "Tech, without the hype.",
+   "pose": "wave",
+   "bit": "Bye!"
+  }
+ ],
+ "cover": {
+  "head": "The first website\nis still online",
+  "hl": "still online",
+  "pose": "point",
+  "prop": {
+   "kind": "big",
+   "text": "info.cern.ch",
+   "hl": "cern"
+  }
+ },
+ "sources": [
+  {
+   "claim": "CERN, 'A short history of the Web': 'info.cern.ch was the address of the world's first website and Web server, running on a NeXT computer at CERN'; first page http://info.cern.ch/hypertext/WWW/TheProject.html; NeXT had 'a hand-written label in red ink: \"This machine is a server. DO NOT POWER IT DOWN!!\"'; page 'contained links to information about the WWW project itself'",
+   "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/",
+   "fetched": "2026-12-11"
+  },
+  {
+   "claim": "CERN, 'Where the web was born': first website 'was dedicated to the World Wide Web project itself and was hosted on Berners-Lee's NeXT computer'; 'In 2013, CERN launched a project to restore this first ever website: info.cern.ch'",
+   "url": "https://home.cern/science/computing/the-birth-of-the-web/where-web-was-born/",
+   "fetched": "2026-12-11"
+  },
+  {
+   "claim": "NPR, 'The World's First Website Launched 30 Years Ago' (Aug 6, 2021): 'On August 6, 1991, the first website was introduced to the world'; 'It's back now, even at its original URL'",
+   "url": "https://npr.org/2021/08/06/1025554426/a-look-back-at-the-very-first-website-ever-launched-30-years-later",
+   "fetched": "2026-12-11"
+  },
+  {
+   "claim": "CERN first-website project (Apr 30, 2013): 'We just put the files back online', a 1992 copy of the first website, at http://info.cern.ch/hypertext/WWW/TheProject.html",
+   "url": "https://first-website.web.cern.ch/node/16.html",
+   "fetched": "2026-12-11"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "breaking": false,
+  "post_at": "2026-12-12T08:00:00+05:30",
+  "instagram_caption": "The world's first website is still online, and you can visit it today.\n\nIt lived at info.cern.ch, on Tim Berners-Lee's NeXT computer at CERN, and it was about the World Wide Web project itself. NPR dates its introduction to the world to August 6, 1991. The computer carried a handwritten label in red ink: \"This machine is a server. DO NOT POWER IT DOWN!!\"\n\nIn 2013 CERN put the pages back online at their original address, using a 1992 copy: info.cern.ch/hypertext/WWW/TheProject.html\n\nThe lesson: the entire web started with one plain page explaining what the web was.\n\nSources: CERN; NPR, Aug 6, 2021.\n\nWhat was the first website you remember visiting?\n\n#theunhyped #TechHistory #Internet #WorldWideWeb #CERN",
+  "youtube_title": "The World's First Website Is Still Online",
+  "youtube_description": "The world's first website lived at info.cern.ch, on Tim Berners-Lee's NeXT computer at CERN, and it was about the World Wide Web project itself. It was introduced to the world on August 6, 1991, and the computer carried a handwritten label: \"This machine is a server. DO NOT POWER IT DOWN!!\" In 2013 CERN put the pages back online at their original address.\n\nSources:\n• CERN, \"A short history of the Web\"\n• CERN, \"Where the web was born\"\n• CERN, first website restoration project (Apr 30, 2013)\n• NPR, \"The World's First Website Launched 30 Years Ago\" (Aug 6, 2021)\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#TechHistory #Internet #Shorts",
+  "youtube_tags": [
+   "first website",
+   "info.cern.ch",
+   "Tim Berners-Lee",
+   "CERN",
+   "World Wide Web",
+   "tech history",
+   "internet history",
+   "the unhyped"
+  ]
+ },
+ "math": [
+  {
+   "expr": "1991",
+   "expect": "1991",
+   "note": "first website introduced to the world on Aug 6, 1991 (NPR, Aug 6, 2021); CERN: server and browser running at CERN by end of 1990"
+  },
+  {
+   "expr": "6",
+   "expect": "6",
+   "note": "August 6 (NPR)"
+  },
+  {
+   "expr": "2013",
+   "expect": "2013",
+   "note": "CERN launched a project to restore the first website in 2013 (CERN, 'Where the web was born')"
+  }
+ ]
+}
