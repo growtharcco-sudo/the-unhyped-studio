@@ -1,0 +1,18 @@
+{
+ "slot": "evening",
+ "breaking": false,
+ "post_at": "2026-12-12T23:30:00+05:30",
+ "instagram_caption": "Most \"open\" AI models are open weights, not open source. Here's the difference.\n\nWeights, also called parameters, are the numbers a model learns in training, and they shape every answer it gives. An open-weight release lets you download them and run the model yourself, under the developer's licence. What is often missing is the training data and the code that did the training.\n\nThe Open Source Initiative's Open Source AI Definition 1.0, released in October 2024, asks for the code, the parameters and information about the training data. In its review, OSI listed Meta's Llama 2 and Mistral's Mixtral as not passing, and AI2's OLMo as passing. Meta says it disagrees with the definition.\n\nWhy it matters: open weights let you run and adapt a model, but not see or rebuild how it was made.\n\nSources: Open Source Initiative; TechCrunch, Oct 28, 2024; Harvard T.H. Chan School, Nov 2026; PBS NewsHour, Jul 2026.\n\nDoes it matter to you whether an AI model is truly open source, or are open weights enough?\n\n#theunhyped #OpenSource #AI #LLM #MachineLearning",
+ "youtube_title": "Open Weights vs Open Source AI: What's the Difference?",
+ "youtube_description": "Weights are the numbers an AI model learns during training. An open-weight release lets you download them and run the model yourself, but many releases leave out the training data and training code. The Open Source Initiative's Open Source AI Definition 1.0, released in October 2024, asks for the code, the parameters and information about the training data, and by its review Meta's Llama 2 and Mistral's Mixtral did not pass while AI2's OLMo did. Meta says it disagrees with the definition.\n\nSources:\n• Open Source Initiative, \"OSAID FAQs\" (Open Source AI Definition 1.0)\n• TechCrunch, \"We finally have an 'official' definition for open source AI\" (Oct 28, 2024)\n• Harvard T.H. Chan School of Public Health, \"How do open-source and open-weight models differ?\" (Nov 3, 2026)\n• PBS NewsHour, \"What's the difference between closed, open-source and open-weight AI? A researcher explains\" (Jul 25, 2026)\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#OpenSource #AI #Shorts",
+ "youtube_tags": [
+  "open weights",
+  "open source AI",
+  "Open Source AI Definition",
+  "OSI",
+  "Llama",
+  "OLMo",
+  "AI explained",
+  "the unhyped"
+ ]
+}

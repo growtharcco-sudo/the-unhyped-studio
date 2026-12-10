@@ -16,7 +16,6 @@ the October 2026 $2 trillion Nasdaq wipeout.
 | Road to Superintelligence | What the big AI labs say their goal is, in their own words | OpenAI Charter, DeepMind, Anthropic sites |
 | How It Actually Works | How Starlink gets internet from space | SpaceX / FCC filings |
 | How It Actually Works | How a deepfake is made, and 3 ways they still slip up | research papers, reputable explainers |
-| How It Actually Works | Open-source AI vs closed AI: what "open weights" means | model licences, OSI definition |
 | How It Actually Works | What happens inside a data center | company sustainability reports, IEA |
 
 ## Open ideas: morning (20 to 35 s)
@@ -53,3 +52,4 @@ the October 2026 $2 trillion Nasdaq wipeout.
 - 2026-12-09 039_what_is_an_ai_agent: What an AI agent actually is (How It Actually Works)
 - 2026-12-11 040_gates_640k_myth: "Bill Gates said 640K is enough" (Myth vs Reality)
 - 2026-12-11 042_first_website: The first website is still online, info.cern.ch (Quick Fact)
+- 2026-12-11 043_open_weights_explained: Open weights vs open source AI (How It Actually Works)

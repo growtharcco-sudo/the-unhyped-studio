@@ -1,0 +1,249 @@
+{
+ "id": "043_open_weights_explained",
+ "series": "How It Actually Works",
+ "voice": "am_liam",
+ "speed": 1.05,
+ "engine": 5,
+ "phrases": [
+  {
+   "say": "That open A I model you downloaded? By the official definition, it's probably not open source.",
+   "cap": "That open AI model you downloaded? By the official definition, it's probably not open source.",
+   "pause": 0.3
+  },
+  {
+   "say": "First, weights are the numbers a model learned during training.",
+   "pause": 0.25
+  },
+  {
+   "say": "They help decide every answer the model gives.",
+   "pause": 0.25
+  },
+  {
+   "say": "Open weights means you can download them and run the model yourself, on the developer's terms.",
+   "cap": "Open weights means you can download them and run the model yourself, on the developer's terms.",
+   "pause": 0.3
+  },
+  {
+   "say": "But many releases leave out the training data and the code that trained it.",
+   "pause": 0.3
+  },
+  {
+   "say": "In October twenty twenty four, the Open Source Initiative set the bar.",
+   "cap": "In October 2024, the Open Source Initiative set the bar.",
+   "pause": 0.2
+  },
+  {
+   "say": "Open source A I must share the code, the parameters, and information about the training data.",
+   "cap": "Open source AI must share the code, the parameters, and information about the training data.",
+   "pause": 0.3
+  },
+  {
+   "say": "In its review, the institute listed Llama two from Meta and Mix troll from Mistral as not passing.",
+   "cap": "In its review, the institute listed Llama 2 from Meta and Mixtral from Mistral as not passing.",
+   "pause": 0.25
+  },
+  {
+   "say": "Meta says it disagrees with the definition.",
+   "pause": 0.25
+  },
+  {
+   "say": "Models that did pass include A I two's Olmo.",
+   "cap": "Models that did pass include AI2's OLMo.",
+   "pause": 0.3
+  },
+  {
+   "say": "My take: open weights are still useful. Just don't confuse them with open source.",
+   "pause": 0.25
+  },
+  {
+   "say": "Follow for more. Sources are in the description."
+  }
+ ],
+ "beats": [
+  {
+   "k": "scene",
+   "at": -1,
+   "head": "Open source?\nOr open weights?",
+   "hl": "open weights?",
+   "pose": "shrug",
+   "prop": {
+    "kind": "big",
+    "text": "OPEN?",
+    "hl": "OPEN"
+   }
+  },
+  {
+   "k": "scene",
+   "at": 1,
+   "head": "Weights =\nlearned numbers",
+   "hl": "learned",
+   "sub": "also called parameters",
+   "pose": "point",
+   "bit": "Numbers?"
+  },
+  {
+   "k": "scene",
+   "at": 2,
+   "head": "They shape\nevery answer",
+   "hl": "every answer",
+   "pose": "idle",
+   "prop": {
+    "kind": "big",
+    "text": "WEIGHTS",
+    "hl": "WEIGHTS"
+   }
+  },
+  {
+   "k": "scene",
+   "at": 3,
+   "head": "Open weights:\ndownload and run",
+   "hl": "Open weights:",
+   "sub": "under the developer's licence",
+   "pose": "swipe",
+   "prop": {
+    "kind": "phone",
+    "state": "swipe"
+   }
+  },
+  {
+   "k": "scene",
+   "at": 4,
+   "head": "Often missing:\ndata and code",
+   "hl": "missing:",
+   "pose": "facepalm",
+   "bit": "Hmm."
+  },
+  {
+   "k": "scene",
+   "at": 5,
+   "head": "The official bar",
+   "hl": "official",
+   "sub": "Open Source AI Definition 1.0, Oct 2024",
+   "pose": "point",
+   "prop": {
+    "kind": "settings",
+    "path": "Open source AI",
+    "rows": [
+     "Code",
+     "Parameters",
+     "Data information"
+    ]
+   }
+  },
+  {
+   "k": "scene",
+   "at": 7,
+   "head": "Didn't pass:\nLlama 2, Mixtral",
+   "hl": "Didn't pass:",
+   "sub": "OSI review, not a certification",
+   "pose": "facepalm",
+   "bit": "Ouch."
+  },
+  {
+   "k": "scene",
+   "at": 8,
+   "head": "Meta disagrees",
+   "hl": "disagrees",
+   "pose": "shrug",
+   "prop": {
+    "kind": "big",
+    "text": "DISPUTED",
+    "hl": "DISPUTED"
+   }
+  },
+  {
+   "k": "scene",
+   "at": 9,
+   "head": "Passed: OLMo",
+   "hl": "OLMo",
+   "sub": "by AI2, per OSI",
+   "pose": "sign",
+   "sign": "FULLY OPEN"
+  },
+  {
+   "k": "scene",
+   "at": 10,
+   "head": "Useful, but\nnot open source",
+   "hl": "not open source",
+   "pose": "idle",
+   "bit": "Got it!"
+  },
+  {
+   "k": "scene",
+   "at": 11,
+   "head": "@theunhyped.ai",
+   "hl": "",
+   "sub": "Tech, without the hype.",
+   "pose": "wave",
+   "bit": "Bye!"
+  }
+ ],
+ "cover": {
+  "head": "Open source?\nOr open weights?",
+  "hl": "open weights?",
+  "pose": "shrug",
+  "bit": "Not the same!"
+ },
+ "sources": [
+  {
+   "claim": "OSI, 'OSAID FAQs' (Open Source AI Definition 1.0): open source AI is 'made freely available with all necessary code, data and parameters'; preferred form includes training software, 'the parameters' and training data; validation: Pythia, OLMo (AI2), Amber, CrystalCoder, T5 passed; Llama2 (Meta), Grok, Phi-2, Mixtral (Mistral) 'lack required components and/or their legal agreements are incompatible'; results 'are not certifications of any kind'",
+   "url": "https://opensource.org/ai/faq",
+   "fetched": "2026-12-11"
+  },
+  {
+   "claim": "TechCrunch, 'We finally have an \"official\" definition for open source AI' (Oct 28, 2024): OSI 'today released version 1.0 of its Open Source AI Definition'; must disclose pertinent details about training data; 'few meet the OSAID's criteria'; Meta: 'we, like others across the industry, disagree with their new definition'",
+   "url": "https://techcrunch.com/2024/10/28/we-finally-have-an-official-definition-for-open-source-ai/?guccounter=1",
+   "fetched": "2026-12-11"
+  },
+  {
+   "claim": "Harvard T.H. Chan School, 'How do open-source and open-weight models differ?' (Nov 2026): weights or parameters 'are learned during training and help determine the model's responses'; open-weight model makes trained settings 'available for others to obtain and use under specified terms'; can run outside the developer's service; reproducing training 'also requires the relevant code and information about the data'; OSAID requires 'code, parameters and information about training data'",
+   "url": "https://hsph.harvard.edu/advanced-learning-academy/news/open-source-vs-open-weight-models/",
+   "fetched": "2026-12-11"
+  },
+  {
+   "claim": "PBS NewsHour / The Conversation (Jul 25, 2026): weights are 'the encoded knowledge the model learned during training'; many developers believe a true open-source model must include source code, weights and training data; open-weight examples include LLaMa, DeepSeek and Qwen",
+   "url": "https://pbs.org/newshour/science/whats-the-difference-between-closed-open%e2%80%91source-and-open-weight-ai-a-researcher-explains",
+   "fetched": "2026-12-11"
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "breaking": false,
+  "post_at": "2026-12-12T23:30:00+05:30",
+  "instagram_caption": "Most \"open\" AI models are open weights, not open source. Here's the difference.\n\nWeights, also called parameters, are the numbers a model learns in training, and they shape every answer it gives. An open-weight release lets you download them and run the model yourself, under the developer's licence. What is often missing is the training data and the code that did the training.\n\nThe Open Source Initiative's Open Source AI Definition 1.0, released in October 2024, asks for the code, the parameters and information about the training data. In its review, OSI listed Meta's Llama 2 and Mistral's Mixtral as not passing, and AI2's OLMo as passing. Meta says it disagrees with the definition.\n\nWhy it matters: open weights let you run and adapt a model, but not see or rebuild how it was made.\n\nSources: Open Source Initiative; TechCrunch, Oct 28, 2024; Harvard T.H. Chan School, Nov 2026; PBS NewsHour, Jul 2026.\n\nDoes it matter to you whether an AI model is truly open source, or are open weights enough?\n\n#theunhyped #OpenSource #AI #LLM #MachineLearning",
+  "youtube_title": "Open Weights vs Open Source AI: What's the Difference?",
+  "youtube_description": "Weights are the numbers an AI model learns during training. An open-weight release lets you download them and run the model yourself, but many releases leave out the training data and training code. The Open Source Initiative's Open Source AI Definition 1.0, released in October 2024, asks for the code, the parameters and information about the training data, and by its review Meta's Llama 2 and Mistral's Mixtral did not pass while AI2's OLMo did. Meta says it disagrees with the definition.\n\nSources:\n• Open Source Initiative, \"OSAID FAQs\" (Open Source AI Definition 1.0)\n• TechCrunch, \"We finally have an 'official' definition for open source AI\" (Oct 28, 2024)\n• Harvard T.H. Chan School of Public Health, \"How do open-source and open-weight models differ?\" (Nov 3, 2026)\n• PBS NewsHour, \"What's the difference between closed, open-source and open-weight AI? A researcher explains\" (Jul 25, 2026)\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#OpenSource #AI #Shorts",
+  "youtube_tags": [
+   "open weights",
+   "open source AI",
+   "Open Source AI Definition",
+   "OSI",
+   "Llama",
+   "OLMo",
+   "AI explained",
+   "the unhyped"
+  ]
+ },
+ "math": [
+  {
+   "expr": "2024",
+   "expect": "2024",
+   "note": "OSI released version 1.0 of the Open Source AI Definition on Oct 28, 2024 (TechCrunch)"
+  },
+  {
+   "expr": "1.0",
+   "expect": "1.0",
+   "note": "Open Source AI Definition version 1.0 (OSI, TechCrunch)"
+  },
+  {
+   "expr": "2",
+   "expect": "2",
+   "note": "Llama 2 (Meta) listed by OSI among models that do not pass (OSI FAQ)"
+  },
+  {
+   "expr": "1 + 1 + 1",
+   "expect": "3",
+   "note": "three things OSAID requires: code, parameters, information about training data (OSI FAQ; Harvard)"
+  }
+ ]
+}
