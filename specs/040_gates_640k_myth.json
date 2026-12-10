@@ -1,0 +1,166 @@
+{
+ "id": "040_gates_640k_myth",
+ "series": "Myth vs Reality",
+ "voice": "am_liam",
+ "speed": 1.05,
+ "engine": 5,
+ "phrases": [
+  {
+   "say": "Bill Gates said six forty K of memory ought to be enough for anybody?",
+   "cap": "Bill Gates said 640K of memory ought to be enough for anybody?",
+   "pause": 0.3
+  },
+  {
+   "say": "Nobody has ever found where he said it.",
+   "pause": 0.3
+  },
+  {
+   "say": "The earliest match Quote Investigator found is a nineteen ninety magazine, undated, with no source.",
+   "cap": "The earliest match Quote Investigator found is a 1990 magazine, undated, with no source.",
+   "pause": 0.3
+  },
+  {
+   "say": "And in nineteen ninety six, Gates denied it.",
+   "cap": "And in 1996, Gates denied it.",
+   "pause": 0.3
+  },
+  {
+   "say": "I've said some stupid things and some wrong things, but not that.",
+   "pause": 0.55
+  },
+  {
+   "say": "My take: when a quote sounds too perfect, ask for the source.",
+   "pause": 0.25
+  },
+  {
+   "say": "Follow for more. Sources are in the description."
+  }
+ ],
+ "beats": [
+  {
+   "k": "scene",
+   "at": -1,
+   "head": "\"640K is enough\nfor anybody\"?",
+   "hl": "640K",
+   "sub": "the IBM PC's old memory limit",
+   "pose": "shrug",
+   "prop": {
+    "kind": "big",
+    "text": "640K",
+    "hl": "640"
+   }
+  },
+  {
+   "k": "scene",
+   "at": 1,
+   "head": "No source.\nAnywhere.",
+   "hl": "No source.",
+   "pose": "facepalm",
+   "bit": "Wait, what?"
+  },
+  {
+   "k": "scene",
+   "at": 2,
+   "head": "First seen:\n1990",
+   "hl": "1990",
+   "sub": "InfoWorld, per Quote Investigator",
+   "pose": "point",
+   "prop": {
+    "kind": "big",
+    "text": "NO SOURCE",
+    "hl": "NO"
+   }
+  },
+  {
+   "k": "scene",
+   "at": 3,
+   "head": "Gates, 1996:",
+   "hl": "1996",
+   "pose": "sign",
+   "sign": "NOT ME"
+  },
+  {
+   "k": "scene",
+   "at": 4,
+   "head": "\"...but not that.\"",
+   "hl": "not that.",
+   "pose": "shrug",
+   "bit": "Ha!"
+  },
+  {
+   "k": "scene",
+   "at": 5,
+   "head": "Too perfect?\nAsk for a source",
+   "hl": "source",
+   "pose": "idle",
+   "bit": "Myth!"
+  },
+  {
+   "k": "scene",
+   "at": 6,
+   "head": "@theunhyped.ai",
+   "hl": "",
+   "sub": "Tech, without the hype.",
+   "pose": "wave",
+   "bit": "Bye!"
+  }
+ ],
+ "cover": {
+  "head": "\"640K is enough\nfor anybody\"?",
+  "hl": "640K",
+  "pose": "shrug",
+  "bit": "Myth!"
+ },
+ "sources": [
+  {
+   "claim": "Quote Investigator, 'Computer Memory: 640K Ought to be Enough for Anyone': first close match is a January 1990 InfoWorld timeline with the line in quotation marks and no date; Gates in 1996: 'I've said some stupid things and some wrong things, but not that. No one involved in computers would ever say that a certain amount of memory is enough for all time.'; 'I would not attribute it to him'",
+   "url": "https://quoteinvestigator.com/2011/09/08/640k-enough/",
+   "fetched": "2026-12-11"
+  },
+  {
+   "claim": "Computerworld, 'The quotable Bill Gates: In his own words' (Jun 23, 2008): 'He never really said that about 640KB of memory being enough'; Gates told Bloomberg Business News in 1996 'but not that'; 'There's never a citation'; Gates: 'Do you realize the pain the industry went through while the IBM PC was limited to 640K?'",
+   "url": "https://www.computerworld.com/article/1564172/the-quotable-bill-gates-in-his-own-words.html",
+   "fetched": "2026-12-11"
+  },
+  {
+   "claim": "Popular Science, '3 myths about tech history to erase from your memory' (Oct 4, 2026): 'Bill Gates never said 640K was enough memory'; 'There's no clear evidence that he ever said it'",
+   "url": "https://www.popsci.com/technology/y2k-myths-moth-computer-bug-bill-gates-640k-quote/",
+   "fetched": "2026-12-11"
+  }
+ ],
+ "post": {
+  "slot": "morning",
+  "breaking": false,
+  "post_at": "2026-12-11T08:00:00+05:30",
+  "instagram_caption": "Bill Gates never said \"640K ought to be enough for anybody.\" At least, nobody has ever found where he did.\n\nThe line is about the 640 kilobyte memory limit of early IBM PCs. Quote Investigator traced it back and found the earliest close match in a 1990 InfoWorld timeline, undated and with no source. Computerworld and Popular Science reach the same verdict: there is no citation.\n\nGates denied it in 1996: \"I've said some stupid things and some wrong things, but not that. No one involved in computers would ever say that a certain amount of memory is enough for all time.\"\n\nThe lesson: when a quote sounds too perfect, ask for the source.\n\nSources: Quote Investigator; Computerworld, Jun 2008; Popular Science, Oct 2026.\n\nWhich famous tech quote do you suspect was never really said?\n\n#theunhyped #BillGates #TechHistory #TechMyths #Computing",
+  "youtube_title": "Bill Gates Never Said 640K Is Enough: The Myth Explained",
+  "youtube_description": "\"640K ought to be enough for anybody\" is one of the most quoted lines in tech history, but nobody has ever found where Bill Gates said it. Quote Investigator found the earliest close match in a 1990 InfoWorld timeline, undated and with no source. In 1996 Gates denied it: \"I've said some stupid things and some wrong things, but not that.\"\n\nSources:\n• Quote Investigator, \"Computer Memory: 640K Ought to be Enough for Anyone\" (Sep 8, 2011)\n• Computerworld, \"The quotable Bill Gates: In his own words\" (Jun 23, 2008)\n• Popular Science, \"3 myths about tech history to erase from your memory\" (Oct 4, 2026)\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#BillGates #TechHistory #Shorts",
+  "youtube_tags": [
+   "Bill Gates",
+   "640K quote",
+   "640K ought to be enough",
+   "tech myths",
+   "tech history",
+   "IBM PC",
+   "misquote",
+   "the unhyped"
+  ]
+ },
+ "math": [
+  {
+   "expr": "640",
+   "expect": "640",
+   "note": "640K (kilobytes), the memory limit the misquote refers to (Quote Investigator; Computerworld: 'the 640KB of memory in IBM's PC')"
+  },
+  {
+   "expr": "1990",
+   "expect": "1990",
+   "note": "earliest close match: InfoWorld timeline, January 1990, undated quote with no source (Quote Investigator)"
+  },
+  {
+   "expr": "1996",
+   "expect": "1996",
+   "note": "Gates's denial, 1996 (Quote Investigator: syndicated column, Jan 1996; Computerworld: Bloomberg Business News, 1996)"
+  }
+ ]
+}

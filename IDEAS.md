@@ -51,3 +51,4 @@ the October 2026 $2 trillion Nasdaq wipeout.
 - 2026-12-09 036_password_change_myth: "Change your password every 90 days" (Myth vs Reality)
 - 2026-12-09 038_first_youtube_video: The first YouTube video is 19 seconds long (Quick Fact)
 - 2026-12-09 039_what_is_an_ai_agent: What an AI agent actually is (How It Actually Works)
+- 2026-12-11 040_gates_640k_myth: "Bill Gates said 640K is enough" (Myth vs Reality)
