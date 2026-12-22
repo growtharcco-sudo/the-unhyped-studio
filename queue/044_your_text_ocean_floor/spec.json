@@ -1,0 +1,160 @@
+{
+ "id": "044_your_text_ocean_floor",
+ "series": "How It Actually Works",
+ "voice": "am_liam",
+ "speed": 1.12,
+ "engine": "3d",
+ "phrases": [
+  {
+   "say": "The last text you sent overseas? It went to the bottom of the ocean.",
+   "pause": 0
+  },
+  {
+   "say": "Let's follow it.",
+   "pause": 0.12
+  },
+  {
+   "say": "You hit send. Your words turn into light.",
+   "pause": 0.2
+  },
+  {
+   "say": "But that light doesn't go up, to a satellite.",
+   "pause": 0.15
+  },
+  {
+   "say": "It goes down.",
+   "pause": 0.25
+  },
+  {
+   "say": "Past the whales. Past the last of the sunlight. In places, almost five miles down.",
+   "pause": 0.45
+  },
+  {
+   "say": "And there it is. The internet.",
+   "pause": 0.4
+  },
+  {
+   "say": "It's about as thick as a garden hose.",
+   "pause": 0.22
+  },
+  {
+   "say": "Cut it open, and your text is in here. Glass, as thin as a human hair.",
+   "pause": 0.22
+  },
+  {
+   "say": "Every call. Every payment. Every meme.",
+   "pause": 0.35
+  },
+  {
+   "say": "Over ninety nine percent of data between continents runs through these.",
+   "pause": 0.15,
+   "cap": "Over 99% of data between continents runs through these."
+  },
+  {
+   "say": "And about two hundred times a year, one gets damaged.",
+   "pause": 0.3,
+   "cap": "And about 200 times a year, one gets damaged."
+  },
+  {
+   "say": "Not by sharks.",
+   "pause": 0.22
+  },
+  {
+   "say": "Mostly by fishing boats, and anchors.",
+   "pause": 0.4
+  },
+  {
+   "say": "Still, New York to London? About thirty milliseconds. Faster than you can blink.",
+   "pause": 0.45,
+   "cap": "Still, New York to London? About 30 milliseconds. Faster than you can blink."
+  },
+  {
+   "say": "So the cloud was never in the sky.",
+   "pause": 0.35
+  },
+  {
+   "say": "It's down here. In the dark.",
+   "pause": 0.2
+  },
+  {
+   "say": "Waiting for your next text.",
+   "pause": 0.25
+  }
+ ],
+ "scenes": [
+  {
+   "els": [
+    {
+     "type": "block",
+     "at": -1,
+     "text": "YOUR LAST TEXT WENT HERE"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "lines": [
+   "YOUR LAST TEXT",
+   "WENT HERE"
+  ]
+ },
+ "sources": [
+  {
+   "url": "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions",
+   "fetched": "2026-12-23",
+   "facts": "garden hose width; fibre like a human hair; about 200 faults a year; fishing vessels and anchors two thirds; fish bites zero faults 2007 to 2014"
+  },
+  {
+   "url": "https://homeland.house.gov/wp-content/uploads/2025/11/2025-11-20-HRG-TMSCIP-Testimony.pdf",
+   "fetched": "2026-12-23",
+   "facts": "over 99% of intercontinental data (TeleGeography testimony); roughly 200 faults a year"
+  },
+  {
+   "url": "https://hackaday.com/2023/08/08/under-the-sea-optical-repeaters-for-submarine-cables",
+   "fetched": "2026-12-23",
+   "facts": "repeaters up to 8,000 m below the surface"
+  },
+  {
+   "url": "https://www.thebroadcastbridge.com/content/entry/3988/trans-atlantic-network-latency-reduced/",
+   "fetched": "2026-12-23",
+   "facts": "New York to London latency under 58.95 ms (round trip)"
+  },
+  {
+   "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=100706",
+   "fetched": "2026-12-23",
+   "facts": "a blink lasts 0.1 to 0.4 s"
+  }
+ ],
+ "math": [
+  {
+   "expr": "8000/1609.344",
+   "expect": 4.97
+  },
+  {
+   "expr": "58.95/2",
+   "expect": 29.5
+  },
+  {
+   "expr": "0.1*1000/29.475",
+   "expect": 3.39
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "breaking": false,
+  "post_at": "2026-12-23T02:34:56+05:30",
+  "instagram_caption": "The last text you sent overseas probably went along the bottom of the ocean, not up to a satellite.\n\nIt travels as light, through glass fibres about as thin as a human hair, inside cables about as wide as a garden hose. In places the equipment sits up to 8,000 metres down.\n\nUndersea cables carry over 99% of data between continents. They get damaged roughly 200 times a year, and about two thirds of faults come from fishing vessels and ships' anchors. Sharks? Fish bites caused zero recorded faults from 2007 to 2014.\n\nNew York to London takes about 30 milliseconds one way.\n\nSources: TeleGeography; US House Homeland Security testimony, Nov 2025; Hackaday; The Broadcast Bridge; Harvard BioNumbers.\n\nDid you think your texts went through space or under the sea?\n\n#theunhyped #Internet #Tech #Ocean #HowItWorks",
+  "youtube_title": "Your Last Text Went to the Bottom of the Ocean",
+  "youtube_description": "Follow one text message from your phone to the bottom of the ocean. Undersea cables carry over 99% of data between continents, through glass fibres about as thin as a human hair, in cables about as wide as a garden hose. They are damaged roughly 200 times a year, mostly by fishing vessels and anchors, not sharks. New York to London takes about 30 milliseconds one way.\n\nSources:\n• TeleGeography, \"Submarine Cable FAQs\"\n• US House Committee on Homeland Security, hearing testimony (Nov 20, 2025)\n• Hackaday, \"Under the Sea: Optical Repeaters for Submarine Cables\" (Aug 8, 2023)\n• The Broadcast Bridge, \"Trans-Atlantic Network Latency Reduced\" (one way time is half the 58.95 ms round trip)\n• Harvard BioNumbers, eye blink duration\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#Internet #Tech #Shorts",
+  "youtube_tags": [
+   "undersea cables",
+   "submarine cable",
+   "how the internet works",
+   "fiber optic",
+   "internet explained",
+   "ocean floor",
+   "3d animation",
+   "the unhyped"
+  ]
+ }
+}
