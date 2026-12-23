@@ -1,0 +1,136 @@
+{
+ "id": "045_norad_santa_call",
+ "series": "How It Actually Works",
+ "voice": "am_liam",
+ "speed": 1.1,
+ "engine": "3d",
+ "phrases": [
+  {
+   "say": "Nineteen fifty five. A phone rings at the base watching for Soviet bombers.",
+   "pause": 0,
+   "cap": "1955. A phone rings at the base watching for Soviet bombers."
+  },
+  {
+   "say": "It's a kid. Asking for Santa.",
+   "pause": 0.25
+  },
+  {
+   "say": "A store had printed Santa's phone number in the paper.",
+   "pause": 0.3
+  },
+  {
+   "say": "It was just a few digits away from the colonel's.",
+   "pause": 0.12
+  },
+  {
+   "say": "And no, the colonel didn't play along.",
+   "pause": 0.35
+  },
+  {
+   "say": "He said Santa wasn't the one he worried about, coming from the North Pole.",
+   "pause": 0.15
+  },
+  {
+   "say": "But that Christmas, someone drew a sleigh on the giant map they used to track unknown aircraft.",
+   "pause": 0.45
+  },
+  {
+   "say": "And the military told the press: we're tracking Santa.",
+   "pause": 0.3
+  },
+  {
+   "say": "Seventy one years later, they still are.",
+   "pause": 0.35,
+   "cap": "71 years later, they still are."
+  },
+  {
+   "say": "Radar watches the north.",
+   "pause": 0.3
+  },
+  {
+   "say": "And satellites, built to spot the heat of a missile launch,",
+   "pause": 0.2
+  },
+  {
+   "say": "look for one red nose.",
+   "pause": 0.3
+  },
+  {
+   "say": "Last year, the hotline took about four hundred and forty thousand calls.",
+   "pause": 0.4,
+   "cap": "Last year, the hotline took about 440,000 calls."
+  },
+  {
+   "say": "All because one kid got the wrong number.",
+   "pause": 0.3
+  },
+  {
+   "say": "And every Christmas Eve, that phone still rings.",
+   "pause": 0.35
+  }
+ ],
+ "scenes": [
+  {
+   "els": [
+    {
+     "type": "block",
+     "at": -1,
+     "text": "A KID CALLED THE MILITARY"
+    }
+   ]
+  }
+ ],
+ "cover": {
+  "lines": [
+   "A KID CALLED",
+   "THE MILITARY"
+  ]
+ },
+ "sources": [
+  {
+   "url": "https://airandspace.si.edu/stories/editorial/why-norad-tracks-santa",
+   "fetched": "2026-12-24",
+   "facts": "Nov 30 1955 call; number a few digits different; sleigh on map; track and guard quote"
+  },
+  {
+   "url": "https://www.militarytimes.com/veterans/military-history/2025/12/24/the-real-story-of-how-norad-began-tracking-santa-claus/",
+   "fetched": "2026-12-24",
+   "facts": "colonel did not play along in the wire story; misdial or misprint unknown"
+  },
+  {
+   "url": "https://gazette.com/2026/12/23/the-magic-behind-the-mission-norad-tracks-santas-global-toy-trek/",
+   "fetched": "2026-12-24",
+   "facts": "440,000 calls last year; 71st year; radar and infrared satellites"
+  },
+  {
+   "url": "https://www.spaceforce.mil/About-Us/Fact-Sheets/Article/2197774/",
+   "fetched": "2026-12-24",
+   "facts": "infrared satellites detect missile launch heat"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2026-1955",
+   "expect": 71
+  }
+ ],
+ "post": {
+  "slot": "evening",
+  "breaking": false,
+  "post_at": "2026-12-24T01:49:20+05:30",
+  "instagram_caption": "In 1955, a kid phoned a US military base and asked for Santa.\n\nA Sears ad in Colorado Springs had printed a number for Santa. It was only a few digits away from the phone of Col. Harry Shoup, at the command watching for Soviet bombers. Nobody knows for sure if the kid misdialled or the ad had a typo.\n\nIn a wire story from the time, the colonel did not play along. But that Christmas his staff added a sleigh to the map used to track unknown aircraft, and the command told the press it would \"track and guard\" Santa.\n\n71 years later, NORAD still does it. Last year the hotline took about 440,000 calls.\n\nSources: Smithsonian National Air and Space Museum; Military Times; The Gazette, Dec 23, 2026; US Space Force.\n\nDid you ever track Santa as a kid?\n\n#theunhyped #NORAD #Santa #ChristmasEve #TechHistory",
+  "youtube_title": "A Kid Called the Military and Asked for Santa",
+  "youtube_description": "In 1955, a child trying to phone Santa reached the US command watching for Soviet bombers. That wrong number is why NORAD still tracks Santa every Christmas Eve, with radar, infrared satellites and a hotline that took about 440,000 calls last year.\n\nSources:\n• Smithsonian National Air and Space Museum, \"Why NORAD Tracks Santa\" (Dec 24, 2020)\n• Military Times, \"The real story of how NORAD began tracking Santa Claus\" (Dec 24, 2025)\n• The Gazette, \"NORAD tracks Santa's global toy trek\" (Dec 23, 2026)\n• US Space Force, Defense Support Program Satellites fact sheet\n\nThe newspaper ad and phone in this video are illustrations.\n\nThe Unhyped: AI, tech and superintelligence, explained without the hype.\nInstagram: @theunhyped.ai\n\n#Santa #TechHistory #Shorts",
+  "youtube_tags": [
+   "NORAD",
+   "NORAD tracks Santa",
+   "Santa tracker",
+   "Christmas Eve",
+   "1955",
+   "Harry Shoup",
+   "tech history",
+   "3d animation",
+   "the unhyped"
+  ]
+ }
+}
