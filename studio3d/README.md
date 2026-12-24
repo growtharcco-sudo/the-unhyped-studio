@@ -14,3 +14,6 @@ A full render takes about 15 to 20 minutes on 2 cores. Keep the final file under
 
 `santa_call/` is Reel 045, "A kid called the military". Same steps, but its folder must be named `santa/`, next to `reel/`.
 Edit `main.tpl.js`, then run `python3 build_main.py` to make `main.js`. `models.js` holds the reusable phone, reindeer, sleigh and jet.
+
+`ai_wedding/` is Reel 046, "AI agents planned a wedding". Same steps, but its folder must be named `wedding/`, next to `reel/`.
+`bots.js` holds the reusable robot cast.
